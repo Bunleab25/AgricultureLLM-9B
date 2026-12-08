@@ -4,7 +4,7 @@
 - **Baseline (Before):** [`aisingapore/Gemma-SEA-LION-v3-9B-IT`](https://huggingface.co/aisingapore/Gemma-SEA-LION-v3-9B-IT)
 - **Stage 1 Checkpoint (After):** [`BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16`](https://huggingface.co/BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16) (`step 3200`, `val_loss = 0.5332`, `17.25 GB` merged `bfloat16` safetensors, `vocab_size = 256000`)
 - **Evaluation Set:** `data/stage1_eval_gate.jsonl` (**400 held-out prompts**, 0 train/val overlap) + **20 zero-shot Khmer & Thai prompts**
-- **Colab Notebook:** [`stage1_eval_colab.ipynb`](notebooks/stage1_eval_colab.ipynb) (executed on Colab `T4 High-RAM`)
+- **Colab Notebook:** [`stage1_eval_colab.ipynb`](../notebooks/stage1_eval_colab.ipynb) (executed on Colab `T4 High-RAM`)
 - **Embedding Model:** `BAAI/bge-m3` | **Judge Model:** `gemini-3.5-flash-lite`
 
 ---

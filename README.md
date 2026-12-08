@@ -11,7 +11,7 @@ A two-stage project to build a text assistant for farm-to-market agriculture tha
 1. **Stage 1, English (done):** QLoRA fine-tune of [`Gemma-SEA-LION-v3-9B-IT`](https://huggingface.co/aisingapore/Gemma-SEA-LION-v3-9B-IT), merged to 16-bit: [`BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16`](https://huggingface.co/BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16).
 2. **Stage 2, Khmer and Thai (not started):** separate adapters trained from the merged Stage 1 checkpoint.
 
-The full write-up, with related work, statistics and limitations, is in **[STAGE1_REPORT.md](STAGE1_REPORT.md)**.
+The full write-up, with related work, statistics and limitations, is in **[docs/STAGE1_REPORT.md](docs/STAGE1_REPORT.md)**.
 
 ## Stage 1 results
 
@@ -45,10 +45,7 @@ The full write-up, with related work, statistics and limitations, is in **[STAGE
 ## Repository layout
 
 ```text
-STAGE1_REPORT.md          technical report (start here)
-STAGE1_EVAL_REPORT.md     raw Colab evaluation log
-STAGE1_DATASETS.md        dataset audit and rejection log
-docs/references.bib       BibTeX for every cited paper (from arXiv metadata)
+docs/                     technical report (STAGE1_REPORT.md), eval log, dataset audit, BibTeX
 assets/                   figures (PNG for the web, PDF for papers)
 configs/                  sampling mix and Unsloth training config
 data/                     small tracked JSONs: stats, loss history, eval summary
@@ -113,4 +110,4 @@ If you use this repository or the Stage 1 model, please cite it using the metada
 
 ## License
 
-Code and documentation in this repository are licensed under the [Apache License 2.0](LICENSE). The fine-tuned weights derive from [`aisingapore/Gemma-SEA-LION-v3-9B-IT`](https://huggingface.co/aisingapore/Gemma-SEA-LION-v3-9B-IT) and remain subject to the Gemma Terms of Use; upstream training datasets retain their original licenses (see [STAGE1_DATASETS.md](STAGE1_DATASETS.md)).
+Code and documentation in this repository are licensed under the [Apache License 2.0](LICENSE). The fine-tuned weights derive from [`aisingapore/Gemma-SEA-LION-v3-9B-IT`](https://huggingface.co/aisingapore/Gemma-SEA-LION-v3-9B-IT) and remain subject to the Gemma Terms of Use; upstream training datasets retain their original licenses (see [docs/STAGE1_DATASETS.md](docs/STAGE1_DATASETS.md)).

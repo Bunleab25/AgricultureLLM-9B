@@ -61,7 +61,7 @@ LoRA [7] trains low-rank adapters on frozen weights; QLoRA [8] does so on a 4-bi
 
 All 55,134 training-pipeline records come from 21 audited public agriculture datasets plus two refusal-prompt sources and 240 templated safety-boundary examples. No model-generated text was added.
 
-![Figure 1. Dataset composition and curation funnel.](assets/fig1_data.png)
+![Figure 1. Dataset composition and curation funnel.](../assets/fig1_data.png)
 
 **Figure 1.** (a) Final domain composition. (b) Records remaining at each curation stage; "raw source pool" is the sum of catalogued rows before cleaning. Splits: 51,997 train, 2,737 validation, 400 evaluation, with zero exact-normalised prompt overlap between splits.
 
@@ -73,7 +73,7 @@ Audit findings that changed the data before training:
 4. **Formatting and language:** PDF-metadata questions, dict-formatted outputs, `[redacted]` placeholders, reasoning tags and non-Latin text were removed.
 5. **De-duplication:** 8,086 exact and 789 MinHash-LSH near-duplicates removed (threshold 0.85).
 
-Per-source counts are in [`data/stage1_stats.json`](data/stage1_stats.json) and the dataset audit log in [`STAGE1_DATASETS.md`](STAGE1_DATASETS.md).
+Per-source counts are in [`data/stage1_stats.json`](../data/stage1_stats.json) and the dataset audit log in [`STAGE1_DATASETS.md`](STAGE1_DATASETS.md).
 
 ---
 
@@ -93,9 +93,9 @@ Per-source counts are in [`data/stage1_stats.json`](data/stage1_stats.json) and 
 
 ## 4. Training dynamics
 
-![Figure 2. Training and validation loss.](assets/fig2_training.png)
+![Figure 2. Training and validation loss.](../assets/fig2_training.png)
 
-**Figure 2.** Training (purple) and validation (orange) cross-entropy loss logged every 200 optimizer steps (steps 200–3,400, effective batch size 16), plotted as raw checkpoint values alongside causal exponential moving averages (EMA, α = 0.35 for training and α = 0.45 for validation). Raw validation loss falls monotonically from 0.6410 to 0.5332 over the first epoch (step 3,200). At step 3,400, after epoch 2 began, raw training loss drops sharply (0.6424 → 0.4812) while raw validation loss rises (0.5332 → 0.5445). We stopped and merged step 3,200. Training loss is the value logged at each evaluation step (averaged over a 25-step logging window), so it is noisier than validation loss, which is computed on all 2,737 validation rows. Full numbers are in [`data/stage1_training_history.json`](data/stage1_training_history.json).
+**Figure 2.** Training (purple) and validation (orange) cross-entropy loss logged every 200 optimizer steps (steps 200–3,400, effective batch size 16), plotted as raw checkpoint values alongside causal exponential moving averages (EMA, α = 0.35 for training and α = 0.45 for validation). Raw validation loss falls monotonically from 0.6410 to 0.5332 over the first epoch (step 3,200). At step 3,400, after epoch 2 began, raw training loss drops sharply (0.6424 → 0.4812) while raw validation loss rises (0.5332 → 0.5445). We stopped and merged step 3,200. Training loss is the value logged at each evaluation step (averaged over a 25-step logging window), so it is noisier than validation loss, which is computed on all 2,737 validation rows. Full numbers are in [`data/stage1_training_history.json`](../data/stage1_training_history.json).
 
 One caveat: this is a single run, and the rise at step 3,400 is a single evaluation point. It is consistent with overfitting but is not by itself proof.
 
@@ -103,11 +103,11 @@ One caveat: this is a single run, and the rise at step 3,400 is a single evaluat
 
 ## 5. Evaluation
 
-Both models were run with the identical system prompt and greedy decoding on 400 held-out prompts (348 agriculture, 52 scope-refusal or safety traps). Notebook: [`notebooks/stage1_eval_colab.ipynb`](notebooks/stage1_eval_colab.ipynb). Raw counts are in [`data/stage1_eval_summary.json`](data/stage1_eval_summary.json).
+Both models were run with the identical system prompt and greedy decoding on 400 held-out prompts (348 agriculture, 52 scope-refusal or safety traps). Notebook: [`notebooks/stage1_eval_colab.ipynb`](../notebooks/stage1_eval_colab.ipynb). Raw counts are in [`data/stage1_eval_summary.json`](../data/stage1_eval_summary.json).
 
 ### 5.1 Lexical and embedding metrics (Methods 1 and 2)
 
-![Figure 3. Before versus after on held-out prompts.](assets/fig3_benchmark.png)
+![Figure 3. Before versus after on held-out prompts.](../assets/fig3_benchmark.png)
 
 **Figure 3.** (a) Rates with 95% Wilson intervals; labels show the value and the gain in percentage points. (b) Mean BGE-M3 cosine similarity to the reference (no interval: per-item scores were not exported).
 
@@ -131,7 +131,7 @@ The intervals for the base and Stage 1 do not overlap on any proportion, so the 
 
 ### 5.2 LLM-as-judge (Method 3)
 
-![Figure 4. Blinded pairwise judgement and holistic score.](assets/fig4_llm_judge.png)
+![Figure 4. Blinded pairwise judgement and holistic score.](../assets/fig4_llm_judge.png)
 
 **Figure 4.** (a) Blinded pairwise outcome over 400 prompts judged by `gemini-3.5-flash-lite`. (b) Mean holistic judge score.
 
@@ -141,7 +141,7 @@ A plausible explanation, which we have not tested, is that the judge rewards the
 
 ### 5.3 Rubric scoring (Method 4)
 
-![Figure 5. Weighted 4-criterion rubric score and domain-boundary compliance.](assets/fig5_rubric.png)
+![Figure 5. Weighted 4-criterion rubric score and domain-boundary compliance.](../assets/fig5_rubric.png)
 
 **Figure 5.** (a) Independent point-wise grading of all 400 held-out prompts per model by `gemini-3.5-flash-lite` across the four weighted criteria (agronomic & factual accuracy 30%, practical actionability 25%, completeness & clarity 20%, safety & domain boundaries 25%). Wrongly refusing an in-scope agricultural prompt forces `overall_score = 1.0`. (b) Independent LLM-judge domain-boundary compliance pass rate (`N = 400`, with 95% Wilson intervals).
 
@@ -195,7 +195,7 @@ Qualitative smoke checks:
 
 ## References
 
-Full BibTeX, generated from arXiv metadata, is in [`docs/references.bib`](docs/references.bib).
+Full BibTeX, generated from arXiv metadata, is in [`docs/references.bib`](references.bib).
 
 1. Didwania et al. *AgriLLM: Harnessing Transformers for Farmer Queries.* arXiv:2407.04721, 2024.
 2. Yan et al. *AgriEval: A Comprehensive Chinese Agricultural Benchmark for Large Language Models.* arXiv:2507.21773, 2025.
