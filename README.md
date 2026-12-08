@@ -1,7 +1,9 @@
 # AgricultureLLM-9B: an agriculture-only assistant for Southeast Asia
 
+[![CI](https://github.com/Bunleab25/AgricultureLLM-9B/actions/workflows/ci.yml/badge.svg)](https://github.com/Bunleab25/AgricultureLLM-9B/actions/workflows/ci.yml)
 [![Model](https://img.shields.io/badge/HuggingFace-AgriLLM--Stage1--EN--9B-yellow?logo=huggingface)](https://huggingface.co/BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16)
 [![Base](https://img.shields.io/badge/Base-Gemma--SEA--LION--v3--9B--IT-green)](https://huggingface.co/aisingapore/Gemma-SEA-LION-v3-9B-IT)
+[![License](https://img.shields.io/badge/License-Apache--2.0-lightgrey)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 
 A two-stage project to build a text assistant for farm-to-market agriculture that politely declines everything else (recipes, coding, trivia) and never invents live prices or unverified chemical doses.
@@ -91,4 +93,24 @@ print(tok.decode(out[0][ids.shape[-1]:], skip_special_tokens=True))
 
 ## Status and limits
 
-Stage 1 is a research prototype. Agronomic advice has not been validated by agronomists or field-tested, and the model should not be used for decisions involving pesticide, veterinary or other safety-critical dosing. The name is shared with a different project, "AgriLLM: Harnessing Transformers for Farmer Queries" (Didwania et al., 2024).
+Stage 1 is a research prototype. Agronomic advice has not been validated by agronomists or field-tested, and the model should not be used for decisions involving pesticide, veterinary or other safety-critical dosing.
+
+**Naming note:** This repository was renamed to **AgricultureLLM-9B** to avoid name collision with *"AgriLLM: Harnessing Transformers for Farmer Queries"* (Didwania et al., 2024); the published Stage 1 HuggingFace checkpoint remains [`BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16`](https://huggingface.co/BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16).
+
+## Citation
+
+If you use this repository or the Stage 1 model, please cite it using the metadata in [`CITATION.cff`](CITATION.cff) or:
+
+```bibtex
+@software{chea2026agriculturellm9b,
+  author  = {Chea, Bunleab},
+  title   = {AgricultureLLM-9B: An Agriculture-Only Assistant for Southeast Asia},
+  year    = {2026},
+  version = {0.1.0-stage1},
+  url     = {https://github.com/Bunleab25/AgricultureLLM-9B}
+}
+```
+
+## License
+
+Code and documentation in this repository are licensed under the [Apache License 2.0](LICENSE). The fine-tuned weights derive from [`aisingapore/Gemma-SEA-LION-v3-9B-IT`](https://huggingface.co/aisingapore/Gemma-SEA-LION-v3-9B-IT) and remain subject to the Gemma Terms of Use; upstream training datasets retain their original licenses (see [STAGE1_DATASETS.md](STAGE1_DATASETS.md)).
