@@ -1,0 +1,32 @@
+{
+  "model": "aisingapore/Gemma-SEA-LION-v3-9B-IT",
+  "merged_model_repo": "BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16",
+  "method": "Unsloth 4-bit QLoRA (r=32, lora_alpha=64, 7 linear modules)",
+  "hardware": "Google Colab NVIDIA L4 (22.5 GB VRAM, 53 GB System RAM)",
+  "train_rows": 51997,
+  "val_rows": 2737,
+  "effective_batch_size": 16,
+  "steps_per_epoch": 3250,
+  "selected_checkpoint_step": 3200,
+  "selected_val_loss": 0.533187,
+  "early_stop_step": 3400,
+  "history": [
+    {"step": 200, "epoch": 0.06, "train_loss": 0.743552, "val_loss": 0.641016},
+    {"step": 400, "epoch": 0.12, "train_loss": 0.707295, "val_loss": 0.607472},
+    {"step": 600, "epoch": 0.18, "train_loss": 0.696399, "val_loss": 0.599152},
+    {"step": 800, "epoch": 0.25, "train_loss": 0.697149, "val_loss": 0.592037},
+    {"step": 1000, "epoch": 0.31, "train_loss": 0.682634, "val_loss": 0.585661},
+    {"step": 1200, "epoch": 0.37, "train_loss": 0.669506, "val_loss": 0.580014},
+    {"step": 1400, "epoch": 0.43, "train_loss": 0.727805, "val_loss": 0.574980},
+    {"step": 1600, "epoch": 0.49, "train_loss": 0.724659, "val_loss": 0.569948},
+    {"step": 1800, "epoch": 0.55, "train_loss": 0.683571, "val_loss": 0.568728},
+    {"step": 2000, "epoch": 0.62, "train_loss": 0.675176, "val_loss": 0.562466},
+    {"step": 2200, "epoch": 0.68, "train_loss": 0.642864, "val_loss": 0.559717},
+    {"step": 2400, "epoch": 0.74, "train_loss": 0.648780, "val_loss": 0.554178},
+    {"step": 2600, "epoch": 0.80, "train_loss": 0.592676, "val_loss": 0.552081},
+    {"step": 2800, "epoch": 0.86, "train_loss": 0.656021, "val_loss": 0.542639},
+    {"step": 3000, "epoch": 0.92, "train_loss": 0.602455, "val_loss": 0.538638},
+    {"step": 3200, "epoch": 0.98, "train_loss": 0.642420, "val_loss": 0.533187},
+    {"step": 3400, "epoch": 1.05, "train_loss": 0.481223, "val_loss": 0.544530}
+  ]
+}

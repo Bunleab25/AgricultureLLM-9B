@@ -1,0 +1,56 @@
+{
+  "dataset": "YuvrajSingh9886/Agriculture-Plan-Diseases-QA-Pairs-Dataset",
+  "url": "https://huggingface.co/datasets/YuvrajSingh9886/Agriculture-Plan-Diseases-QA-Pairs-Dataset",
+  "domain": "plant_diseases_pests",
+  "license": "unspecified",
+  "gated": false,
+  "num_rows": 2681,
+  "approx_size": "347.98 kB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "YuvrajSingh9886/Agriculture-Plan-Diseases-QA-Pairs-Dataset",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "Unnamed: 0",
+    "ANSWER",
+    "QUESTION.question",
+    "QUESTION.paragraph"
+  ],
+  "sample_rows": [
+    {
+      "Unnamed: 0": 0,
+      "ANSWER": "Root feed with tridomorph 75% EC 2ml in 100ml water once in a month for 3 months.",
+      "QUESTION.question": "What is the root feed recommendation for managing tree diseases?",
+      "QUESTION.paragraph": "Root feed with tridomorph 75% EC 2ml in 100ml water once in a month for 3 months"
+    },
+    {
+      "Unnamed: 0": 1,
+      "ANSWER": "Tridomorph should be applied as a root feed, using 2ml in 100ml water, once monthly for 3 months.",
+      "QUESTION.question": "How should tridomorph be applied for disease management?",
+      "QUESTION.paragraph": "Root feed with tridomorph 75% EC 2ml in 100ml water once in a month for 3 months"
+    },
+    {
+      "Unnamed: 0": 2,
+      "ANSWER": "Tridomorph should be applied once a month.",
+      "QUESTION.question": "How often should tridomorph be applied for effective disease control?",
+      "QUESTION.paragraph": "Root feed with tridomorph 75% EC 2ml in 100ml water once in a month for 3 months"
+    },
+    {
+      "Unnamed: 0": 3,
+      "ANSWER": "Tridomorph is administrated as a root feed.",
+      "QUESTION.question": "In what form is tridomorph administrated for disease control?",
+      "QUESTION.paragraph": "Root feed with tridomorph 75% EC 2ml in 100ml water once in a month for 3 months"
+    },
+    {
+      "Unnamed: 0": 4,
+      "ANSWER": "75% EC.",
+      "QUESTION.question": "What is the concentration of tridomorph used in the root feed?",
+      "QUESTION.paragraph": "Root feed with tridomorph 75% EC 2ml in 100ml water once in a month for 3 months"
+    }
+  ]
+}

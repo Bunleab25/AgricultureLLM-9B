@@ -1,0 +1,83 @@
+{
+  "total_records": 55134,
+  "splits": {
+    "train": 51997,
+    "val": 2737,
+    "eval_gate": 400
+  },
+  "refusal_percentage": 13.01,
+  "role_bucket_counts": {
+    "agroforestry_postharvest_tech": 5132,
+    "aquaculture": 4999,
+    "crops_agronomy": 19701,
+    "livestock_vet": 7710,
+    "refusal": 7172,
+    "soil_irrigation_disease": 10420
+  },
+  "source_counts": {
+    "45acp/agronomy": 7723,
+    "DigiGreen/human_curated_qa_dataset": 813,
+    "Fatika01/nigeria-livestock-llm-benchmark": 415,
+    "KurmaAI/AQUA-Test-Dataset": 4999,
+    "Mahesh2841/Agriculture": 439,
+    "Solshine/Reflection-Tuning-Natural-Farming_Agricultural-Dataset": 138,
+    "StackOverflowed512/indian-farmer-negotiation-data": 500,
+    "TheAIchemist13/beekeeping-llama3-hf": 348,
+    "Twiza/chickenfarming": 53,
+    "YuvrajSingh9886/Agriculture-Irrigation-QA-Pairs-Dataset": 3468,
+    "YuvrajSingh9886/Agriculture-Plan-Diseases-QA-Pairs-Dataset": 1917,
+    "YuvrajSingh9886/Agriculture-Soil-QA-Pairs-Dataset": 3402,
+    "argilla/farming": 1682,
+    "darthludious/adaption-precision-agriculture-qa-augmented": 996,
+    "databricks/databricks-dolly-15k": 4432,
+    "flamiinngo/agronomy-qa-agriculture": 1261,
+    "ghananlpcommunity/ghana-farmer-qa": 1597,
+    "manifesta/verified-agronomy-17k": 9465,
+    "morningstarxcdcode/adaption-agriculture-qa-farmerchat-ag-qa": 5212,
+    "prathmeshadsod/HarvestOps": 901,
+    "prathmeshadsod/postharvest": 1000,
+    "rodriguescarson/adaption-cooking-free-seed": 2500,
+    "stage1/safety_boundary_templates": 240,
+    "yeziR4/adaption-agri-qa-with-evidence-boundaries": 1633
+  },
+  "per_source_cleaned_before_sampling": {
+    "45acp/agronomy": 8156,
+    "DigiGreen/human_curated_qa_dataset": 999,
+    "Fatika01/nigeria-livestock-llm-benchmark": 417,
+    "KurmaAI/AQUA-Test-Dataset": 19688,
+    "Mahesh2841/Agriculture": 5870,
+    "Solshine/Reflection-Tuning-Natural-Farming_Agricultural-Dataset": 158,
+    "StackOverflowed512/indian-farmer-negotiation-data": 5000,
+    "TheAIchemist13/beekeeping-llama3-hf": 520,
+    "Twiza/chickenfarming": 53,
+    "YuvrajSingh9886/Agriculture-Irrigation-QA-Pairs-Dataset": 3822,
+    "YuvrajSingh9886/Agriculture-Plan-Diseases-QA-Pairs-Dataset": 2656,
+    "YuvrajSingh9886/Agriculture-Soil-QA-Pairs-Dataset": 3423,
+    "argilla/farming": 1695,
+    "darthludious/adaption-precision-agriculture-qa-augmented": 10374,
+    "databricks/databricks-dolly-15k": 9185,
+    "flamiinngo/agronomy-qa-agriculture": 1914,
+    "ghananlpcommunity/ghana-farmer-qa": 15174,
+    "manifesta/verified-agronomy-17k": 17199,
+    "morningstarxcdcode/adaption-agriculture-qa-farmerchat-ag-qa": 40090,
+    "prathmeshadsod/HarvestOps": 10000,
+    "prathmeshadsod/postharvest": 10000,
+    "rodriguescarson/adaption-cooking-free-seed": 4000,
+    "stage1/safety_boundary_templates": 240,
+    "yeziR4/adaption-agri-qa-with-evidence-boundaries": 1778
+  },
+  "dedup_stats": {
+    "input_records": 64009,
+    "kept_records": 55134,
+    "exact_duplicates_dropped": 8086,
+    "near_duplicates_dropped": 789,
+    "clip_duplicates_dropped": 0
+  },
+  "leakage_check": {
+    "train_val_overlap": 0,
+    "train_eval_overlap": 0,
+    "val_eval_overlap": 0
+  },
+  "profile": "full",
+  "dry_run_previews": false
+}

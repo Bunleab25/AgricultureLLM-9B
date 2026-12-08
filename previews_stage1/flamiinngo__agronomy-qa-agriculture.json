@@ -1,0 +1,44 @@
+{
+  "dataset": "flamiinngo/agronomy-qa-agriculture",
+  "url": "https://huggingface.co/datasets/flamiinngo/agronomy-qa-agriculture",
+  "domain": "general_agronomy",
+  "license": "apache-2.0",
+  "gated": false,
+  "num_rows": 1914,
+  "approx_size": "255.62 kB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "flamiinngo/agronomy-qa-agriculture",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "question",
+    "answer"
+  ],
+  "sample_rows": [
+    {
+      "question": "why is crop rotation important in farming?",
+      "answer": "This helps to prevent soil erosion and depletion, and can also help to control pests and diseases"
+    },
+    {
+      "question": "what is crop rotation",
+      "answer": "Crop rotation is the practice of growing a series of different crops in the same area over several seasons"
+    },
+    {
+      "question": "what are the different methods of irrigation?",
+      "answer": "surface irrigation, drip irrigation, and sprinkler irrigation"
+    },
+    {
+      "question": "why is soil health vital?",
+      "answer": "Soil health is critical to crop growth and productivity, as it provides the necessary nutrients and support for plants to thrive."
+    },
+    {
+      "question": "what are the causes of soil degradation?",
+      "answer": "erosion, compaction, and nutrient depletion"
+    }
+  ]
+}

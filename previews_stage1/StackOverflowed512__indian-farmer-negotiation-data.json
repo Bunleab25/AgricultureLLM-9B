@@ -1,0 +1,64 @@
+{
+  "dataset": "StackOverflowed512/indian-farmer-negotiation-data",
+  "url": "https://huggingface.co/datasets/StackOverflowed512/indian-farmer-negotiation-data",
+  "domain": "agribusiness_markets",
+  "license": "apache-2.0",
+  "gated": false,
+  "num_rows": 5000,
+  "approx_size": "1.06 MB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "StackOverflowed512/indian-farmer-negotiation-data",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "input",
+    "output"
+  ],
+  "sample_rows": [
+    {
+      "input": "Crop: Peas (Matar), State: Jharkhand, Mandi Price: ₹56.4/kg, Trader Offer: ₹53.5/kg, Quantity: 11300 kg, Trend: rising, Urgency: medium",
+      "output": {
+        "recommended_price": "₹55.5–57.8/kg",
+        "reason": "With low urgency and rising prices, the farmer is in the strongest position. No reason to accept a low offer.",
+        "farmer_sentence": "Aur do-teen din ruk sakta hoon, rate aur badhega — abhi 56.6 pe le lo."
+      }
+    },
+    {
+      "input": "Crop: Mustard, State: Madhya Pradesh, Mandi Price: ₹65.4/kg, Trader Offer: ₹51.0/kg, Quantity: 200 kg, Trend: stable, Urgency: medium",
+      "output": {
+        "recommended_price": "₹61.1–67.9/kg",
+        "reason": "Price gap is significant at ₹14.4/kg. Market is moving upward — farmer should hold firm or explore other buyers.",
+        "farmer_sentence": "Seth ji, aaj 64.5 rupaye chal raha hai mandi mein, itna to dena padega."
+      }
+    },
+    {
+      "input": "Crop: Cabbage (Patta Gobhi), State: Odisha, Mandi Price: ₹17.3/kg, Trader Offer: ₹17.5/kg, Quantity: 1500 kg, Trend: falling, Urgency: high",
+      "output": {
+        "recommended_price": "₹17.5/kg",
+        "reason": "The offer is close to mandi price. Market is stable. Negotiating further risks losing a reasonable buyer.",
+        "farmer_sentence": "Theek hai bhai, 17.5 chalega — deal pakka."
+      }
+    },
+    {
+      "input": "Crop: Banana, State: Tamil Nadu, Mandi Price: ₹20.6/kg, Trader Offer: ₹17.0/kg, Quantity: 1100 kg, Trend: falling, Urgency: low",
+      "output": {
+        "recommended_price": "₹18.4–19.7/kg",
+        "reason": "Market is stable. Trader offer is slightly below mandi rate by ₹3.6/kg. A small negotiation can bridge the gap.",
+        "farmer_sentence": "Market stable hai, 19.0 sahi rate hai, isse kam nahi chalega."
+      }
+    },
+    {
+      "input": "Crop: Brinjal (Baingan), State: Odisha, Mandi Price: ₹13.6/kg, Trader Offer: ₹13.0/kg, Quantity: 14600 kg, Trend: stable, Urgency: medium",
+      "output": {
+        "recommended_price": "₹13.2–13.4/kg",
+        "reason": "With moderate urgency and stable trend, a compromise at 13.3/kg balances quick sale with fair value.",
+        "farmer_sentence": "Market stable hai, 13.3 sahi rate hai, isse kam nahi chalega."
+      }
+    }
+  ]
+}

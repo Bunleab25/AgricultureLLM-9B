@@ -1,0 +1,83 @@
+{
+  "dataset": "Twiza/chickenfarming",
+  "url": "https://huggingface.co/datasets/Twiza/chickenfarming",
+  "domain": "poultry",
+  "license": "unspecified",
+  "gated": false,
+  "num_rows": 53,
+  "approx_size": "5.89 kB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "Twiza/chickenfarming",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "conversations"
+  ],
+  "sample_rows": [
+    {
+      "conversations": [
+        {
+          "from": "user",
+          "value": "I want to start a small chicken farm. What do I need to begin?"
+        },
+        {
+          "from": "assistant",
+          "value": "You'll need a coop, bedding, feed, water, chicks, and knowledge about feeding, vaccination, and biosecurity."
+        }
+      ]
+    },
+    {
+      "conversations": [
+        {
+          "from": "user",
+          "value": "How many chickens can I keep in a small backyard?"
+        },
+        {
+          "from": "assistant",
+          "value": "For a small backyard, 10-20 chickens are ideal to manage space and waste efficiently."
+        }
+      ]
+    },
+    {
+      "conversations": [
+        {
+          "from": "user",
+          "value": "What breed of chicken is best for eggs?"
+        },
+        {
+          "from": "assistant",
+          "value": "For eggs, consider layers like Rhode Island Red, Leghorn, or Sussex breeds."
+        }
+      ]
+    },
+    {
+      "conversations": [
+        {
+          "from": "user",
+          "value": "Which breed grows fastest for meat?"
+        },
+        {
+          "from": "assistant",
+          "value": "Broiler breeds like Cornish Cross grow fastest for meat."
+        }
+      ]
+    },
+    {
+      "conversations": [
+        {
+          "from": "user",
+          "value": "How often should I feed my chickens?"
+        },
+        {
+          "from": "assistant",
+          "value": "Feed adult chickens twice a day with a balanced diet, and make sure they always have clean water."
+        }
+      ]
+    }
+  ]
+}

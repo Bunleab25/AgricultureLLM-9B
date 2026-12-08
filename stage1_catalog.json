@@ -1,0 +1,734 @@
+{
+  "generated_at": "2026-12-06",
+  "stage": "Stage 1 — Clean English Text Q&A / Instruction SFT + Offline Refusal Sources",
+  "purpose": "Verified English-only, public/ungated text Q&A and worked advisory datasets for Stage 1 of an Agriculture-Only LLM.",
+  "summary": {
+    "total_datasets": 23,
+    "positive_sft_datasets": 21,
+    "positive_sft_total_rows": 314953,
+    "refusal_source_datasets": 2,
+    "refusal_source_total_rows": 19011
+  },
+  "datasets": [
+    {
+      "id": "manifesta/verified-agronomy-17k",
+      "url": "https://huggingface.co/datasets/manifesta/verified-agronomy-17k",
+      "domain_group": "Agronomy Calculations & Reasoning",
+      "domain_slug": "agronomy_calculations",
+      "role": "positive_sft",
+      "origin": "existing_selected",
+      "rows": 17199,
+      "approx_size": "1.14 MB",
+      "columns": [
+        "id",
+        "question",
+        "worked_solution",
+        "answer",
+        "family",
+        "subtask",
+        "answer_type",
+        "answer_unit",
+        "citation",
+        "difficulty",
+        "verified_by",
+        "verification_note",
+        "numeric_tolerance",
+        "exactly_gradable",
+        "verifiable"
+      ],
+      "recommended_columns": [
+        "question",
+        "worked_solution",
+        "answer"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "cc0-1.0",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/manifesta__verified-agronomy-17k.json",
+      "notes": "Verified worked agronomy calculations (unit conversions, seeding rates, sprayer calibration, grain moisture/test weight)."
+    },
+    {
+      "id": "45acp/agronomy",
+      "url": "https://huggingface.co/datasets/45acp/agronomy",
+      "domain_group": "General Agronomy & Crop Science",
+      "domain_slug": "general_agronomy",
+      "role": "positive_sft",
+      "origin": "existing_selected",
+      "rows": 8507,
+      "approx_size": "1.11 MB",
+      "columns": [
+        "question",
+        "answer",
+        "loss"
+      ],
+      "recommended_columns": [
+        "question",
+        "answer"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "mit",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/45acp__agronomy.json",
+      "notes": "Clean general agronomy and crop science Q&A."
+    },
+    {
+      "id": "flamiinngo/agronomy-qa-agriculture",
+      "url": "https://huggingface.co/datasets/flamiinngo/agronomy-qa-agriculture",
+      "domain_group": "General Agronomy & Crop Science",
+      "domain_slug": "general_agronomy",
+      "role": "positive_sft",
+      "origin": "existing_selected",
+      "rows": 1914,
+      "approx_size": "255.62 kB",
+      "columns": [
+        "question",
+        "answer"
+      ],
+      "recommended_columns": [
+        "question",
+        "answer"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "apache-2.0",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/flamiinngo__agronomy-qa-agriculture.json",
+      "notes": "Retained canonical version (duplicates KisanVaani/AgricaQA excluded)."
+    },
+    {
+      "id": "Mahesh2841/Agriculture",
+      "url": "https://huggingface.co/datasets/Mahesh2841/Agriculture",
+      "domain_group": "General Agronomy & Crop Science",
+      "domain_slug": "general_agronomy",
+      "role": "positive_sft",
+      "origin": "existing_selected",
+      "rows": 5916,
+      "approx_size": "582.53 kB",
+      "columns": [
+        "instruction",
+        "input",
+        "response"
+      ],
+      "recommended_columns": [
+        "instruction",
+        "input",
+        "response"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/Mahesh2841__Agriculture.json",
+      "notes": "General agriculture instruction-response dataset."
+    },
+    {
+      "id": "DigiGreen/human_curated_qa_dataset",
+      "url": "https://huggingface.co/datasets/DigiGreen/human_curated_qa_dataset",
+      "domain_group": "General Agronomy & Crop Science",
+      "domain_slug": "general_agronomy",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 1000,
+      "approx_size": "1.42 MB",
+      "columns": [
+        "crop_name",
+        "question",
+        "answer"
+      ],
+      "recommended_columns": [
+        "question",
+        "answer"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "cc-by-4.0",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/DigiGreen__human_curated_qa_dataset.json",
+      "notes": "Human-curated regenerative agriculture Q&A covering fertilization, irrigation-pest links, and field equipment sanitation."
+    },
+    {
+      "id": "yeziR4/adaption-agri-qa-with-evidence-boundaries",
+      "url": "https://huggingface.co/datasets/yeziR4/adaption-agri-qa-with-evidence-boundaries",
+      "domain_group": "General Agronomy & Crop Science",
+      "domain_slug": "general_agronomy",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 20024,
+      "approx_size": "60.51 MB",
+      "columns": [
+        "prompt",
+        "completion",
+        "enhanced_prompt",
+        "enhanced_completion",
+        "evidence_id",
+        "license",
+        "response_contract",
+        "source",
+        "task_type",
+        "verification_status"
+      ],
+      "recommended_columns": [
+        "prompt",
+        "enhanced_completion"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/yeziR4__adaption-agri-qa-with-evidence-boundaries.json",
+      "notes": "Evidence-grounded field diagnostic & irrigation Q&A. Filter out rows where source == 'KisanVaani/agriculture-qa-english-only' during SFT to avoid duplicating flamiinngo."
+    },
+    {
+      "id": "YuvrajSingh9886/Agriculture-Soil-QA-Pairs-Dataset",
+      "url": "https://huggingface.co/datasets/YuvrajSingh9886/Agriculture-Soil-QA-Pairs-Dataset",
+      "domain_group": "Soil Science, Irrigation & Plant Diseases",
+      "domain_slug": "soil_science",
+      "role": "positive_sft",
+      "origin": "existing_selected",
+      "rows": 3447,
+      "approx_size": "520.99 kB",
+      "columns": [
+        "Unnamed: 0",
+        "ANSWER",
+        "QUESTION.question",
+        "QUESTION.paragraph"
+      ],
+      "recommended_columns": [
+        "QUESTION.question",
+        "ANSWER"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/YuvrajSingh9886__Agriculture-Soil-QA-Pairs-Dataset.json",
+      "notes": "Soil science and fertility Q&A pairs with source paragraphs."
+    },
+    {
+      "id": "YuvrajSingh9886/Agriculture-Irrigation-QA-Pairs-Dataset",
+      "url": "https://huggingface.co/datasets/YuvrajSingh9886/Agriculture-Irrigation-QA-Pairs-Dataset",
+      "domain_group": "Soil Science, Irrigation & Plant Diseases",
+      "domain_slug": "irrigation_water",
+      "role": "positive_sft",
+      "origin": "existing_selected",
+      "rows": 3851,
+      "approx_size": "615.97 kB",
+      "columns": [
+        "Unnamed: 0",
+        "ANSWER",
+        "QUESTION.question",
+        "QUESTION.paragraph"
+      ],
+      "recommended_columns": [
+        "QUESTION.question",
+        "ANSWER"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/YuvrajSingh9886__Agriculture-Irrigation-QA-Pairs-Dataset.json",
+      "notes": "Companion irrigation & water management Q&A. Filter out early front-matter/document-title rows before training."
+    },
+    {
+      "id": "YuvrajSingh9886/Agriculture-Plan-Diseases-QA-Pairs-Dataset",
+      "url": "https://huggingface.co/datasets/YuvrajSingh9886/Agriculture-Plan-Diseases-QA-Pairs-Dataset",
+      "domain_group": "Soil Science, Irrigation & Plant Diseases",
+      "domain_slug": "plant_diseases_pests",
+      "role": "positive_sft",
+      "origin": "existing_selected",
+      "rows": 2681,
+      "approx_size": "347.98 kB",
+      "columns": [
+        "Unnamed: 0",
+        "ANSWER",
+        "QUESTION.question",
+        "QUESTION.paragraph"
+      ],
+      "recommended_columns": [
+        "QUESTION.question",
+        "ANSWER"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/YuvrajSingh9886__Agriculture-Plan-Diseases-QA-Pairs-Dataset.json",
+      "notes": "Companion plant & tree disease management Q&A pairs."
+    },
+    {
+      "id": "argilla/farming",
+      "url": "https://huggingface.co/datasets/argilla/farming",
+      "domain_group": "Livestock, Poultry, Beekeeping & Veterinary Basics",
+      "domain_slug": "general_farming_livestock",
+      "role": "positive_sft",
+      "origin": "existing_selected",
+      "rows": 1695,
+      "approx_size": "2.38 MB",
+      "columns": [
+        "id",
+        "instruction",
+        "response"
+      ],
+      "recommended_columns": [
+        "instruction",
+        "response"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/argilla__farming.json",
+      "notes": "General farming instruction-response including livestock management, animal welfare, and farm economics."
+    },
+    {
+      "id": "morningstarxcdcode/adaption-agriculture-qa-farmerchat-ag-qa",
+      "url": "https://huggingface.co/datasets/morningstarxcdcode/adaption-agriculture-qa-farmerchat-ag-qa",
+      "domain_group": "Livestock, Poultry, Beekeeping & Veterinary Basics",
+      "domain_slug": "livestock_and_mixed_advisory",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 40473,
+      "approx_size": "50.80 MB",
+      "columns": [
+        "original_prompt",
+        "original_completion",
+        "enhanced_prompt",
+        "enhanced_completion"
+      ],
+      "recommended_columns": [
+        "enhanced_prompt",
+        "enhanced_completion"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/morningstarxcdcode__adaption-agriculture-qa-farmerchat-ag-qa.json",
+      "notes": "Large English smallholder Q&A with strong livestock coverage (goats, rabbits, dairy cattle, poultry) alongside crops. Use enhanced_prompt/enhanced_completion to avoid [REDACTED] placeholders."
+    },
+    {
+      "id": "Fatika01/nigeria-livestock-llm-benchmark",
+      "url": "https://huggingface.co/datasets/Fatika01/nigeria-livestock-llm-benchmark",
+      "domain_group": "Livestock, Poultry, Beekeeping & Veterinary Basics",
+      "domain_slug": "livestock_veterinary",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 420,
+      "approx_size": "41.62 kB",
+      "columns": [
+        "Question",
+        "Answer",
+        "Category"
+      ],
+      "recommended_columns": [
+        "Question",
+        "Answer"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/Fatika01__nigeria-livestock-llm-benchmark.json",
+      "notes": "Cattle management, dairy breeds, disease recognition (e.g., trypanosomiasis, ticks), and veterinary/ethnoveterinary Q&A."
+    },
+    {
+      "id": "Twiza/chickenfarming",
+      "url": "https://huggingface.co/datasets/Twiza/chickenfarming",
+      "domain_group": "Livestock, Poultry, Beekeeping & Veterinary Basics",
+      "domain_slug": "poultry",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 53,
+      "approx_size": "5.89 kB",
+      "columns": [
+        "conversations"
+      ],
+      "recommended_columns": [
+        "conversations"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/Twiza__chickenfarming.json",
+      "notes": "Clean English poultry farming Q&A (broilers, layers, coop setup, feeding, vaccination, biosecurity)."
+    },
+    {
+      "id": "TheAIchemist13/beekeeping-llama3-hf",
+      "url": "https://huggingface.co/datasets/TheAIchemist13/beekeeping-llama3-hf",
+      "domain_group": "Livestock, Poultry, Beekeeping & Veterinary Basics",
+      "domain_slug": "beekeeping_apiculture",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 651,
+      "approx_size": "255.69 kB",
+      "columns": [
+        "output",
+        "input",
+        "instruction"
+      ],
+      "recommended_columns": [
+        "instruction",
+        "output"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/TheAIchemist13__beekeeping-llama3-hf.json",
+      "notes": "English apiculture/beekeeping advisory Q&A (wax production, pollination, hive population control). Ignore Llama-3 template wrapper in input column."
+    },
+    {
+      "id": "KurmaAI/AQUA-Test-Dataset",
+      "url": "https://huggingface.co/datasets/KurmaAI/AQUA-Test-Dataset",
+      "domain_group": "Aquaculture & Fish Farming",
+      "domain_slug": "aquaculture_fish_farming",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 20000,
+      "approx_size": "37.24 MB",
+      "columns": [
+        "question",
+        "response"
+      ],
+      "recommended_columns": [
+        "question",
+        "response"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "mit",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/KurmaAI__AQUA-Test-Dataset.json",
+      "notes": "Full-scale 20k fluent English aquaculture & fish farming Q&A (shrimp, tilapia, catfish, seed stock, feed budgeting, farm-gate pricing, sustainability)."
+    },
+    {
+      "id": "prathmeshadsod/postharvest",
+      "url": "https://huggingface.co/datasets/prathmeshadsod/postharvest",
+      "domain_group": "Post-Harvest Storage & Harvest Operations",
+      "domain_slug": "post_harvest_storage",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 10000,
+      "approx_size": "37.74 MB",
+      "columns": [
+        "input",
+        "output",
+        "enhanced_prompt",
+        "enhanced_completion",
+        "reasoning"
+      ],
+      "recommended_columns": [
+        "input",
+        "output"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/prathmeshadsod__postharvest.json",
+      "notes": "Worked English advisory scenarios for packhouses, cold-chain limits, root/grain storage losses, and food safety triage."
+    },
+    {
+      "id": "prathmeshadsod/HarvestOps",
+      "url": "https://huggingface.co/datasets/prathmeshadsod/HarvestOps",
+      "domain_group": "Post-Harvest Storage & Harvest Operations",
+      "domain_slug": "post_harvest_storage",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 10000,
+      "approx_size": "11.15 MB",
+      "columns": [
+        "input",
+        "output",
+        "reasoning"
+      ],
+      "recommended_columns": [
+        "input",
+        "output"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/prathmeshadsod__HarvestOps.json",
+      "notes": "Distinct worked English advisory scenarios for village grain/produce stores (wheat, bananas, chilli, onions, paddy rice moisture & temperature monitoring)."
+    },
+    {
+      "id": "ghananlpcommunity/ghana-farmer-qa",
+      "url": "https://huggingface.co/datasets/ghananlpcommunity/ghana-farmer-qa",
+      "domain_group": "Agroforestry, Precision Ag / Farm Tech & Agribusiness",
+      "domain_slug": "agroforestry_and_tree_crops",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 151469,
+      "approx_size": "27.99 MB",
+      "columns": [
+        "question",
+        "answer",
+        "category",
+        "source_text",
+        "original_twi",
+        "file_name"
+      ],
+      "recommended_columns": [
+        "question",
+        "answer"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "cc-by-nc-4.0",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/ghananlpcommunity__ghana-farmer-qa.json",
+      "notes": "151k clean English smallholder Q&A with dedicated agroforestry/tree-crop categories (Shade & Intercropping, Tree Maintenance & Pruning, Field Setup & Layout, Post-Harvest Storage)."
+    },
+    {
+      "id": "Solshine/Reflection-Tuning-Natural-Farming_Agricultural-Dataset",
+      "url": "https://huggingface.co/datasets/Solshine/Reflection-Tuning-Natural-Farming_Agricultural-Dataset",
+      "domain_group": "Agroforestry, Precision Ag / Farm Tech & Agribusiness",
+      "domain_slug": "agroforestry_natural_farming",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 158,
+      "approx_size": "251.91 kB",
+      "columns": [
+        "conversation_id",
+        "prompt",
+        "response"
+      ],
+      "recommended_columns": [
+        "prompt",
+        "response"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/Solshine__Reflection-Tuning-Natural-Farming_Agricultural-Dataset.json",
+      "notes": "Agroforestry, alley cropping, swales, and natural farming advisory Q&A (strip <thinking> tags if training non-CoT SFT)."
+    },
+    {
+      "id": "darthludious/adaption-precision-agriculture-qa-augmented",
+      "url": "https://huggingface.co/datasets/darthludious/adaption-precision-agriculture-qa-augmented",
+      "domain_group": "Agroforestry, Precision Ag / Farm Tech & Agribusiness",
+      "domain_slug": "precision_ag_farm_tech",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 10495,
+      "approx_size": "25.94 MB",
+      "columns": [
+        "original_prompt",
+        "original_completion",
+        "enhanced_prompt",
+        "enhanced_completion"
+      ],
+      "recommended_columns": [
+        "enhanced_prompt",
+        "enhanced_completion"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "unspecified",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/darthludious__adaption-precision-agriculture-qa-augmented.json",
+      "notes": "Precision agriculture, farm tech adoption, irrigation engineering, and input-cost calculations. Use enhanced_prompt/enhanced_completion (original_prompt has nulls)."
+    },
+    {
+      "id": "StackOverflowed512/indian-farmer-negotiation-data",
+      "url": "https://huggingface.co/datasets/StackOverflowed512/indian-farmer-negotiation-data",
+      "domain_group": "Agroforestry, Precision Ag / Farm Tech & Agribusiness",
+      "domain_slug": "agribusiness_markets",
+      "role": "positive_sft",
+      "origin": "new_discovered",
+      "rows": 5000,
+      "approx_size": "1.06 MB",
+      "columns": [
+        "input",
+        "output"
+      ],
+      "recommended_columns": [
+        "input",
+        "output"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "apache-2.0",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/StackOverflowed512__indian-farmer-negotiation-data.json",
+      "notes": "Agribusiness & farm-gate market price negotiation advisory (mandi price vs. trader offer, market trend, urgency, reasoning)."
+    },
+    {
+      "id": "databricks/databricks-dolly-15k",
+      "url": "https://huggingface.co/datasets/databricks/databricks-dolly-15k",
+      "domain_group": "Negative / Refusal Sources (Out-of-Domain Prompts Only)",
+      "domain_slug": "refusal_source_general",
+      "role": "refusal_source",
+      "origin": "new_discovered",
+      "rows": 15011,
+      "approx_size": "7.29 MB",
+      "columns": [
+        "instruction",
+        "context",
+        "response",
+        "category"
+      ],
+      "recommended_columns": [
+        "instruction"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "cc-by-sa-3.0",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/databricks__databricks-dolly-15k.json",
+      "notes": "General non-agriculture instruction set. Use ONLY instruction prompts paired with templated agriculture-only refusals (never train on positive answers)."
+    },
+    {
+      "id": "rodriguescarson/adaption-cooking-free-seed",
+      "url": "https://huggingface.co/datasets/rodriguescarson/adaption-cooking-free-seed",
+      "domain_group": "Negative / Refusal Sources (Out-of-Domain Prompts Only)",
+      "domain_slug": "refusal_source_recipes",
+      "role": "refusal_source",
+      "origin": "new_discovered",
+      "rows": 4000,
+      "approx_size": "1.27 MB",
+      "columns": [
+        "original_prompt",
+        "original_completion",
+        "enhanced_prompt",
+        "enhanced_completion"
+      ],
+      "recommended_columns": [
+        "original_prompt"
+      ],
+      "languages": [
+        "en"
+      ],
+      "license": "cc-by-nc-4.0",
+      "gated": false,
+      "verified_sample_rows": 5,
+      "preview_file": "previews_stage1/rodriguescarson__adaption-cooking-free-seed.json",
+      "notes": "Direct English recipe & culinary questions (e.g. 'Give a full recipe for...'). Use ONLY original_prompt paired with templated agriculture-only refusals (never train on positive answers)."
+    }
+  ],
+  "excluded_or_rejected": [
+    {
+      "id": "Professor/agronomy-qa-pairs",
+      "reason": "Explicitly excluded: contains Yoruba/Hausa & numeric garbage."
+    },
+    {
+      "id": "soketlabs/SARTHI-AgriData",
+      "reason": "Explicitly excluded: Hindi Devanagari answers."
+    },
+    {
+      "id": "KisanVaani/agriculture-qa-english-only",
+      "reason": "Explicitly excluded: duplicate of flamiinngo/agronomy-qa-agriculture."
+    },
+    {
+      "id": "badokorach/AgricaQA",
+      "reason": "Explicitly excluded: duplicate of flamiinngo/agronomy-qa-agriculture."
+    },
+    {
+      "id": "shchoi83/agriQA",
+      "reason": "Explicitly excluded: noisy regional call-center shorthand."
+    },
+    {
+      "id": "talhakk/agriculture-qa",
+      "reason": "Audited & rejected: duplicate KCC shorthand / flamiinngo overlap."
+    },
+    {
+      "id": "SuhailDT/agriculture-qa",
+      "reason": "Audited & rejected: duplicate of talhakk/agriculture-qa."
+    },
+    {
+      "id": "agriculture-food-systems-ai/* (19 aquaculture QA repos)",
+      "reason": "Audited & excluded from bulk SFT: commercial sample previews with only 2-3 rows per repo (~54 rows total across all 19 repos, failing the >=5 sample row rule)."
+    },
+    {
+      "id": "YounanAI/Poultry",
+      "reason": "Audited & rejected: Arabic Q&A."
+    },
+    {
+      "id": "gevsystem/odin-v0-3-veterinary",
+      "reason": "Audited & rejected: Spanish Q&A."
+    },
+    {
+      "id": "AgroguardAI/agri-qa",
+      "reason": "Audited & rejected: Fulfulde/Igbo/Hausa non-English Q&A."
+    },
+    {
+      "id": "viggovet/Veterinary-Med",
+      "reason": "Audited & rejected: gated dataset."
+    },
+    {
+      "id": "Dharine/livestock_10k",
+      "reason": "Audited & rejected: raw symptom-to-disease CSV table, not text Q&A."
+    },
+    {
+      "id": "harxsan/agriculture-livestock-data",
+      "reason": "Audited & rejected: raw disease-symptoms table, not text Q&A."
+    },
+    {
+      "id": "Lollipop-Lemon/Veterinairy_PawPal_Clinic",
+      "reason": "Audited & rejected: dominated by repetitive pirate-talk refusal spam."
+    },
+    {
+      "id": "AI71ai/agrillm-train-146k",
+      "reason": "Audited & excluded: contains non-agriculture contamination (e.g., garment manufacturing plant questions in row 1)."
+    },
+    {
+      "id": "2077AIDataFoundation/KINA",
+      "reason": "Audited & excluded: multi-discipline benchmark (Law/Engineering/History); <5% agriculture."
+    },
+    {
+      "id": "krummholz-ai-llc/synthetic-forestry-me-nne",
+      "reason": "Audited & rejected: tabular forest plot inventory CSV, not text Q&A."
+    }
+  ]
+}

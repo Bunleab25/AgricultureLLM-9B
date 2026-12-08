@@ -1,0 +1,132 @@
+seed: 42
+val_ratio: 0.05
+eval_gate_size: 400
+dedup:
+  minhash_threshold: 0.85
+  num_perm: 128
+  shingle_k: 5
+
+profiles:
+  full:
+    description: "Balanced ~66k-row Stage 1 English Agriculture SFT + ~11% Refusal mix"
+    caps:
+      # 1. Crops, Agronomy & Quantitative Math (~27k)
+      "manifesta/verified-agronomy-17k":
+        max_rows: 10000
+        stratify_by: "subtask"
+      "45acp/agronomy":
+        max_rows: 8507
+      "flamiinngo/agronomy-qa-agriculture":
+        max_rows: 1914
+      "Mahesh2841/Agriculture":
+        max_rows: 5500
+      "DigiGreen/human_curated_qa_dataset":
+        max_rows: 1000
+
+      # 2. Soil, Irrigation, Plant Diseases & Field Diagnostics (~13k)
+      "YuvrajSingh9886/Agriculture-Soil-QA-Pairs-Dataset":
+        max_rows: 3447
+      "YuvrajSingh9886/Agriculture-Irrigation-QA-Pairs-Dataset":
+        max_rows: 3500
+      "YuvrajSingh9886/Agriculture-Plan-Diseases-QA-Pairs-Dataset":
+        max_rows: 2681
+      "yeziR4/adaption-agri-qa-with-evidence-boundaries":
+        max_rows: 4500
+
+      # 3. Livestock, Poultry, Beekeeping & Vet Basics (~8.3k)
+      "morningstarxcdcode/adaption-agriculture-qa-farmerchat-ag-qa":
+        max_rows: 5500
+        prioritize_livestock: true
+      "argilla/farming":
+        max_rows: 1695
+      "TheAIchemist13/beekeeping-llama3-hf":
+        max_rows: 651
+      "Fatika01/nigeria-livestock-llm-benchmark":
+        max_rows: 420
+      "Twiza/chickenfarming":
+        max_rows: 53
+
+      # 4. Aquaculture & Fish Farming (~5k)
+      "KurmaAI/AQUA-Test-Dataset":
+        max_rows: 5000
+
+      # 5. Agroforestry, Post-Harvest, Farm Tech & Agribusiness (~5.7k)
+      "ghananlpcommunity/ghana-farmer-qa":
+        max_rows: 2000
+      "prathmeshadsod/postharvest":
+        max_rows: 1000
+      "prathmeshadsod/HarvestOps":
+        max_rows: 1000
+      "darthludious/adaption-precision-agriculture-qa-augmented":
+        max_rows: 1000
+      "Solshine/Reflection-Tuning-Natural-Farming_Agricultural-Dataset":
+        max_rows: 158
+      "StackOverflowed512/indian-farmer-negotiation-data":
+        max_rows: 500
+
+      # 6. Offline Agriculture-Only Refusals (~7k / ~11% of mix)
+      "databricks/databricks-dolly-15k":
+        max_rows: 4500
+      "rodriguescarson/adaption-cooking-free-seed":
+        max_rows: 2500
+      "stage1/safety_boundary_templates":
+        max_rows: 240
+
+  fast:
+    description: "Balanced ~33k-row fast-iteration Stage 1 profile"
+    caps:
+      "manifesta/verified-agronomy-17k":
+        max_rows: 5000
+        stratify_by: "subtask"
+      "45acp/agronomy":
+        max_rows: 4250
+      "flamiinngo/agronomy-qa-agriculture":
+        max_rows: 1000
+      "Mahesh2841/Agriculture":
+        max_rows: 2750
+      "DigiGreen/human_curated_qa_dataset":
+        max_rows: 500
+
+      "YuvrajSingh9886/Agriculture-Soil-QA-Pairs-Dataset":
+        max_rows: 1750
+      "YuvrajSingh9886/Agriculture-Irrigation-QA-Pairs-Dataset":
+        max_rows: 1750
+      "YuvrajSingh9886/Agriculture-Plan-Diseases-QA-Pairs-Dataset":
+        max_rows: 1350
+      "yeziR4/adaption-agri-qa-with-evidence-boundaries":
+        max_rows: 2250
+
+      "morningstarxcdcode/adaption-agriculture-qa-farmerchat-ag-qa":
+        max_rows: 2750
+        prioritize_livestock: true
+      "argilla/farming":
+        max_rows: 1000
+      "TheAIchemist13/beekeeping-llama3-hf":
+        max_rows: 400
+      "Fatika01/nigeria-livestock-llm-benchmark":
+        max_rows: 300
+      "Twiza/chickenfarming":
+        max_rows: 53
+
+      "KurmaAI/AQUA-Test-Dataset":
+        max_rows: 2500
+
+      "ghananlpcommunity/ghana-farmer-qa":
+        max_rows: 1000
+      "prathmeshadsod/postharvest":
+        max_rows: 500
+      "prathmeshadsod/HarvestOps":
+        max_rows: 500
+      "darthludious/adaption-precision-agriculture-qa-augmented":
+        max_rows: 500
+      "Solshine/Reflection-Tuning-Natural-Farming_Agricultural-Dataset":
+        max_rows: 158
+      "StackOverflowed512/indian-farmer-negotiation-data":
+        max_rows: 250
+
+      "databricks/databricks-dolly-15k":
+        max_rows: 2250
+      "rodriguescarson/adaption-cooking-free-seed":
+        max_rows: 1250
+      "stage1/safety_boundary_templates":
+        max_rows: 120

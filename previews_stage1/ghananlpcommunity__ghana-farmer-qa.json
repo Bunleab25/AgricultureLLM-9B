@@ -1,0 +1,68 @@
+{
+  "dataset": "ghananlpcommunity/ghana-farmer-qa",
+  "url": "https://huggingface.co/datasets/ghananlpcommunity/ghana-farmer-qa",
+  "domain": "agroforestry_and_tree_crops",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "num_rows": 151469,
+  "approx_size": "27.99 MB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "ghananlpcommunity/ghana-farmer-qa",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "question",
+    "answer",
+    "category",
+    "source_text",
+    "original_twi",
+    "file_name"
+  ],
+  "sample_rows": [
+    {
+      "question": "Why is it important to space my cocoa trees 10 feet by 10 feet apart?",
+      "answer": "Proper spacing ensures each tree gets enough sunlight, soil nutrients, and airflow. Planting them 10 feet by 10 feet prevents overcrowding, reduces the spread of diseases, and gives cocoa plants room to yield healthy pods.",
+      "category": "Field Setup & Layout",
+      "source_text": "They will clear the land, they will give us cocoa seedlings and we will plant them, and they will give us plantains, so they will do the layout and pegging lines; the spacing will be about 10 feet by 10 feet. When we finish that, we will give you the cocoa, and you place it next to the plantains. But actually, I haven't planted it yet because...",
+      "original_twi": "ɔmo bɛ twaa ɔmo bɛma yɛ cocoa nurse na yɛde adua na ɔmo ama yɛn borɔdeɛ nti ɔmo bɛyɛ lie and pergen line mpɛ no bɛyɛ 10 feet 10 feet no yɛ wie a na yɛama wo cocoa na ɔde asi borɔdeɛ no nkyɛn enti mmom deɛ manya nto because",
+      "file_name": "P74kzqm2nno_035.wav"
+    },
+    {
+      "question": "What is pegging, and why is it done on my farmland before planting?",
+      "answer": "Pegging involves placing wooden sticks in the ground to mark the exact spots where crops should be planted. It helps keep your farm rows straight and evenly spaced, making weeding, spraying, and harvesting much easier later on.",
+      "category": "Field Setup & Layout",
+      "source_text": "They will clear the land, they will give us cocoa seedlings and we will plant them, and they will give us plantains, so they will do the layout and pegging lines; the spacing will be about 10 feet by 10 feet. When we finish that, we will give you the cocoa, and you place it next to the plantains. But actually, I haven't planted it yet because...",
+      "original_twi": "ɔmo bɛ twaa ɔmo bɛma yɛ cocoa nurse na yɛde adua na ɔmo ama yɛn borɔdeɛ nti ɔmo bɛyɛ lie and pergen line mpɛ no bɛyɛ 10 feet 10 feet no yɛ wie a na yɛama wo cocoa na ɔde asi borɔdeɛ no nkyɛn enti mmom deɛ manya nto because",
+      "file_name": "P74kzqm2nno_035.wav"
+    },
+    {
+      "question": "Why do we plant crops in straight lines instead of placing them randomly across the farm?",
+      "answer": "Planting in straight lines ensures that every crop gets equal room and light, prevents overcrowding, and allows you to walk through the farm easily to carry out maintenance without damaging young plants.",
+      "category": "Field Setup & Layout",
+      "source_text": "They will clear the land, they will give us cocoa seedlings and we will plant them, and they will give us plantains, so they will do the layout and pegging lines; the spacing will be about 10 feet by 10 feet. When we finish that, we will give you the cocoa, and you place it next to the plantains. But actually, I haven't planted it yet because...",
+      "original_twi": "ɔmo bɛ twaa ɔmo bɛma yɛ cocoa nurse na yɛde adua na ɔmo ama yɛn borɔdeɛ nti ɔmo bɛyɛ lie and pergen line mpɛ no bɛyɛ 10 feet 10 feet no yɛ wie a na yɛama wo cocoa na ɔde asi borɔdeɛ no nkyɛn enti mmom deɛ manya nto because",
+      "file_name": "P74kzqm2nno_035.wav"
+    },
+    {
+      "question": "Why must I clear my land completely before planting new cocoa seedlings?",
+      "answer": "Clearing weeds, bushes, and heavy debris removes competition for soil nutrients and water, while also eliminating pests and diseases that could attack delicate young cocoa plants.",
+      "category": "Field Setup & Layout",
+      "source_text": "They will clear the land, they will give us cocoa seedlings and we will plant them, and they will give us plantains, so they will do the layout and pegging lines; the spacing will be about 10 feet by 10 feet. When we finish that, we will give you the cocoa, and you place it next to the plantains. But actually, I haven't planted it yet because...",
+      "original_twi": "ɔmo bɛ twaa ɔmo bɛma yɛ cocoa nurse na yɛde adua na ɔmo ama yɛn borɔdeɛ nti ɔmo bɛyɛ lie and pergen line mpɛ no bɛyɛ 10 feet 10 feet no yɛ wie a na yɛama wo cocoa na ɔde asi borɔdeɛ no nkyɛn enti mmom deɛ manya nto because",
+      "file_name": "P74kzqm2nno_035.wav"
+    },
+    {
+      "question": "Why do I need to plant plantains next to my new cocoa trees?",
+      "answer": "Young cocoa trees burn easily under direct sunlight. Plantains grow quickly with large leaves that act as natural umbrellas, providing the shade and soil moisture young cocoa needs to survive its first couple of years.",
+      "category": "Shade & Intercropping",
+      "source_text": "They will clear the land, they will give us cocoa seedlings and we will plant them, and they will give us plantains, so they will do the layout and pegging lines; the spacing will be about 10 feet by 10 feet. When we finish that, we will give you the cocoa, and you place it next to the plantains. But actually, I haven't planted it yet because...",
+      "original_twi": "ɔmo bɛ twaa ɔmo bɛma yɛ cocoa nurse na yɛde adua na ɔmo ama yɛn borɔdeɛ nti ɔmo bɛyɛ lie and pergen line mpɛ no bɛyɛ 10 feet 10 feet no yɛ wie a na yɛama wo cocoa na ɔde asi borɔdeɛ no nkyɛn enti mmom deɛ manya nto because",
+      "file_name": "P74kzqm2nno_035.wav"
+    }
+  ]
+}

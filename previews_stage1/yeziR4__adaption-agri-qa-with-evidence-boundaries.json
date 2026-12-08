@@ -1,0 +1,92 @@
+{
+  "dataset": "yeziR4/adaption-agri-qa-with-evidence-boundaries",
+  "url": "https://huggingface.co/datasets/yeziR4/adaption-agri-qa-with-evidence-boundaries",
+  "domain": "general_agronomy",
+  "license": "unspecified",
+  "gated": false,
+  "num_rows": 20024,
+  "approx_size": "60.51 MB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "yeziR4/adaption-agri-qa-with-evidence-boundaries",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "prompt",
+    "completion",
+    "enhanced_prompt",
+    "enhanced_completion",
+    "evidence_id",
+    "license",
+    "response_contract",
+    "source",
+    "task_type",
+    "verification_status"
+  ],
+  "sample_rows": [
+    {
+      "prompt": "Give the best evidence-based next step, then state the evidence boundary. Scenario: Cassava on a small diversified farm is at early vegetative growth and has been wilting during the hottest part of the day for several days, and the wilting has worsened slightly over the past few days The field is clay loam and received under half an inch of rain about 9 days ago. Canopy color looks normal and no pests or lesions are visible. No soil moisture reading has been taken this season. What should the grower do before deciding whether to irrigate?",
+      "completion": "Answer: Afternoon wilting by itself is not reliable evidence of a real water shortage at early vegetative growth. A soil moisture check in the root zone, alongside under half an inch of rain received 9 days back and the coming forecast, should guide the irrigation call. Boundary: These observations do not confirm a diagnosis or treatment need; verify the indicated field evidence before acting.",
+      "enhanced_prompt": null,
+      "enhanced_completion": "**Best Evidence-Based Next Step**\n\nPhysically verify soil moisture at the active root zone (approximately 6–12 inches deep) using a soil probe, auger, or the hand-feel method before deciding whether to irrigate. \n\nDo not irrigate based solely on visual wilting. Cassava (*Manihot esculenta*) exhibits strong stomatal regulation and leaf reorientation, which often causes transient midday wilting during peak heat to conserve water, even when soil moisture is adequate. Because the field is clay loam (which has a high water-holding capacity) and the crop is in early vegetative growth (meaning a shallower root system), the grower must confirm an actual water deficit before applying water. Over-irrigating clay loam at this stage can lead to anaerobic conditions, nutrient leaching, and root rot (e.g., *Phytophthora* or *Pythium*) without any yield benefit.\n\nWhen checking the soil:\n*   **If the soil forms a ball or ribbon and feels cool/damp:** The wilting is likely a physiological response; delay irrigation.\n*   **If the soil is crumbly, dusty, or does not hold shape:** A genuine soil water deficit exists; irrigate.\n\n**Evidence Boundary**\n\nThis recommendation relies on agronomic consensus regarding soil water monitoring and the physiological distinction between transient wilting and permanent wilting in cassava. However, the evidence is bounded by the following limitations:\n\n1.  **Root Functionality:** While a moisture check distinguishes between heat stress and drought stress, if soil moisture is adequate but wilting persists, this test alone cannot diagnose why the plant cannot access water. Unseen subsurface issues like root-knot nematodes, soil compaction, or fertilizer burn could be the cause.\n2.  **Subjectivity and Varietal Variability:** The hand-feel method introduces human error in estimating available water, particularly in clay loams where moisture distribution can be uneven. Additionally, drought tolerance and stomatal sensitivity vary significantly by cultivar, meaning the threshold for acceptable wilting before yield loss is not uniform across all varieties.\n3.  **Microclimate and Sub-soil Data:** Without local Evapotranspiration (ET) data or weather station metrics, \"the hottest part of the day\" remains a qualitative metric, limiting precision for long-term scheduling. Furthermore, while surface sampling confirms the immediate root zone, it may not accurately predict long-term sub-soil moisture reserves.",
+      "evidence_id": "DIAG_920e9c2e640baf343d1b",
+      "license": "Original competition dataset",
+      "response_contract": "DIRECT_FIRST_BOUNDARY",
+      "source": "Original synthetic scenarios with agronomic validity filtering",
+      "task_type": "field_diagnostic_reasoning",
+      "verification_status": "SOURCE_BOUNDED"
+    },
+    {
+      "prompt": "Give the best evidence-based next step, then state the evidence boundary. Scenario: Two days after a long irrigation run on rice at tillering in a family-run operation, the heavy clay soil is still wet near the surface and a few plants look slightly wilted despite wet soil. The grower is considering another overhead sprinkler irrigation cycle before the weekend. Root-zone moisture has not been checked, and drainage here has been slow in past seasons. Weather has held three consecutive days of heavy rain. Should the grower irrigate again or hold off?",
+      "completion": "Answer: Adding more water to soil this wet risks pushing past what the profile can hold. Because drainage has been slow here before, and the surface is still wet after a long irrigation run, a direct root-zone check should come before another overhead sprinkler irrigation cycle. Boundary: These observations do not confirm a diagnosis or treatment need; verify the indicated field evidence before acting.",
+      "enhanced_prompt": null,
+      "enhanced_completion": "**Best Evidence-Based Next Step**\n**Hold off on irrigation immediately and physically verify root-zone conditions.** The grower should not run the sprinklers before the weekend. Instead, they must scout the field using a probe, auger, or shovel to check the soil moisture profile at the root zone (15–30 cm depth) and examine root health for discoloration, sloughing, or a lack of white root tips.\n\n**Reasoning**\n1. **Physiological Wilting:** Wilting despite wet surface soil is a classic indicator of root hypoxia (oxygen deprivation) or root rot, not water deficit. In heavy clay soils, pore spaces fill with water following a long irrigation run and three consecutive days of heavy rain, displacing the oxygen required for root respiration. This prevents roots from taking up water, creating a paradoxical \"wet wilt.\"\n2. **Soil Physics:** Heavy clay has low hydraulic conductivity. Adding more water via overhead sprinklers will exacerbate saturation, prolong anaerobic conditions, and increase the risk of denitrification, nutrient lockout (e.g., nitrogen and zinc), and the accumulation of phytotoxic reduced compounds (e.g., hydrogen sulfide, organic acids). \n3. **Crop Management:** While rice is semi-aquatic, sprinkler-irrigated (aerobic) systems require managed soil moisture rather than continuous saturation. Prolonged stagnation during the tillering stage can degrade established root systems and increase the risk of water-mold pathogens.\n\n**Evidence Boundary**\nThis recommendation relies on general agronomic principles of soil physics and rice physiology rather than direct measurement. It is bounded by the following unknowns:\n* **Lack of Quantitative Data:** There is no soil water potential (tensiometer) or volumetric water content data to confirm the exact saturation depth relative to the root zone.\n* **Pathogen Presence:** The wilting could be compounded by a specific soil-borne pathogen outbreak (e.g., *Pythium* or *Achlya*) that requires laboratory analysis to confirm.\n* **Subsurface Drainage Functionality:** The assumption of slow drainage is based on past seasons rather than current infiltration testing, and does not account for potential unseen subsurface drainage failures or successes.\n* **Micro-climate Variation:** The advice applies to the observed area; it does not account for field elevation changes where drainage might differ significantly.",
+      "evidence_id": "DIAG_4cd5dad017240ce65ddb",
+      "license": "Original competition dataset",
+      "response_contract": "DIRECT_FIRST_BOUNDARY",
+      "source": "Original synthetic scenarios with agronomic validity filtering",
+      "task_type": "field_diagnostic_reasoning",
+      "verification_status": "SOURCE_BOUNDED"
+    },
+    {
+      "prompt": "Answer this agricultural question directly, then state the evidence boundary. Question: How can Red-rust in mango trees be managed?",
+      "completion": "Answer: Effective management of Red-rust in mango trees involves using Bordeaux mixture (0.6%) or Copper oxychloride (0.25%) to control the disease. These treatments help reduce the spread of the disease and prevent its impact on mango foliage. Boundary: This is general source-based guidance; confirm current local conditions and appropriate extension guidance before acting.",
+      "enhanced_prompt": null,
+      "enhanced_completion": "Red rust (Algal Leaf Spot) in mango trees, caused by the parasitic alga *Cephaleuros virescens*, is managed through an integrated approach combining cultural and chemical controls:\n\n**Cultural Management:**\n- **Pruning & Sanitation:** Regularly prune infected branches and twigs, and collect and burn fallen leaves to reduce the algal inoculum load.\n- **Canopy Management:** Ensure proper tree spacing and thin the canopy to improve air circulation and sunlight penetration, as the alga thrives in humid, shady conditions.\n- **Nutrition:** Maintain balanced fertilization, avoiding excessive nitrogen which promotes succulent growth that is more susceptible to infection.\n\n**Chemical Management:**\n- **Copper-based Sprays:** Apply copper-based treatments such as Bordeaux mixture or copper oxychloride. Dormant sprays of lime sulfur can also be effective.\n- **Timing:** Sprays are most effective when applied during the emergence of new flushes, at the first sign of symptoms, or during the pre-monsoon season.\n\n**Evidence Boundary:**\nThis information is based on established phytopathological principles and general agricultural extension guidelines. It does not account for specific local pesticide regulations, registered product availability, resistance patterns in specific regions, or unique microclimatic conditions. Users must verify chemical registration, dosage rates, and application timing with local agricultural authorities or certified agronomists before acting.",
+      "evidence_id": "KISAN_00177",
+      "license": "Apache-2.0",
+      "response_contract": "DIRECT_FIRST_BOUNDARY",
+      "source": "KisanVaani/agriculture-qa-english-only",
+      "task_type": "concise_agronomy_qa",
+      "verification_status": "SOURCE_BOUNDED"
+    },
+    {
+      "prompt": "Answer this agricultural question directly, then state the evidence boundary. Question: What maize variety is drought resistant?",
+      "completion": "Answer: DroughtGard: This is a genetically modified maize variety that has been engineered to be resistant to drought. Boundary: This is general source-based guidance; confirm current local conditions and appropriate extension guidance before acting.",
+      "enhanced_prompt": null,
+      "enhanced_completion": "There is no single maize variety that is universally drought-resistant; instead, drought tolerance is a trait found in specific hybrids and open-pollinated varieties developed for particular regions and stress levels. Prominent examples include the **DroughtGard Hybrids** (such as DKC62-97) developed by Bayer (formerly Monsanto), which contain the *cspB* gene to maintain yield under water stress, and the **Water Efficient Maize for Africa (WEMA)** project varieties like **ZM521** or **HB2**, which are bred specifically for smallholder farmers in sub-Saharan Africa. Additionally, many public breeding programs offer local varieties such as **CIMMYT's CML495** or **CML312** lines, which serve as drought-tolerant parents for regional hybrids.\n\n**Evidence Boundary**:\nThe evidence boundary for this answer is limited to commercially released hybrids and publicly documented breeding lines with verified field trial data demonstrating superior yield stability under controlled or natural drought conditions compared to standard checks. It excludes experimental germplasm not yet available to farmers, anecdotal claims without agronomic data, and varieties where \"drought resistance\" refers only to survival (avoidance) rather than maintained grain yield (tolerance). Furthermore, performance is strictly context-dependent; a variety proven drought-resistant in one agro-ecological zone may not perform similarly in another due to differences in soil type, temperature, and drought timing.",
+      "evidence_id": "KISAN_00410",
+      "license": "Apache-2.0",
+      "response_contract": "DIRECT_FIRST_BOUNDARY",
+      "source": "KisanVaani/agriculture-qa-english-only",
+      "task_type": "concise_agronomy_qa",
+      "verification_status": "SOURCE_BOUNDED"
+    },
+    {
+      "prompt": "Give the best evidence-based next step, then state the evidence boundary. Scenario: Potatoes at early vegetative growth on a research plot show collapsing plants scattered through the block concentrated near a shared fence line in this clay loam field. The grower has not pulled any plants to look at roots or crown tissue, and soil moisture has not been checked at depth. Previous crop was a cereal crop, and weather has stayed three consecutive days of heavy rain. What should the grower check before choosing a treatment?",
+      "completion": "Answer: Wilting or stunting can come from root disease, crown damage, compaction, waterlogging, or drought, so appearance above ground is not enough. Pull several affected plants to examine roots and crowns, and take a soil moisture reading at depth in the clay loam field first. Take a closer second look within a short interval, to see if conditions have shifted. Boundary: These observations do not confirm a diagnosis or treatment need; verify the indicated field evidence before acting.",
+      "enhanced_prompt": null,
+      "enhanced_completion": "**Best Evidence-Based Next Step**\n\n**Excavate multiple symptomatic plants (including the root ball and surrounding soil) alongside adjacent healthy plants to physically inspect root and crown tissue integrity, while simultaneously probing soil saturation and aeration at depth near the fence line.**\n\nSpecifically, the grower must:\n1. **Examine Tissue:** Look for necrotic lesions, water-soaked stems, discoloration, or hollowing. Smell the tissue (a foul odor often indicates bacterial soft rot like *Pectobacterium* / Blackleg, while an earthy, mushy smell suggests water molds like *Pythium* or *Phytophthora*). General root sloughing without specific lesions points toward waterlogging (anoxia).\n2. **Assess Soil Physics:** Use a soil probe, auger, or dig to a depth of 6–8 inches near the fence line to check for standing water, gleying (grayish soil indicating anaerobic conditions), or a perched water table compared to the rest of the block. \n3. **Check for Pests:** Given the previous cereal crop, search for wireworms feeding on roots or developing tubers.\n\n**Rationale:**\nCollapsing potato plants following heavy rain on clay loam present non-specific symptoms that could indicate physiological suffocation, fungal root rot, bacterial soft rot, or pest damage. Additionally, the concentration near the fence line suggests a micro-drainage bottleneck where water pools, but it also represents a boundary for potential herbicide drift from a neighboring field. Applying fungicides for a bacterial issue or abiotic stress is ineffective and wasteful; drainage correction is required for anoxia, while specific controls are needed for pathogens. A short-interval follow-up inspection is also recommended to see if conditions have shifted.\n\n**Evidence Boundary**\n\n**The boundary lies between field-level diagnostic observation and laboratory-confirmed etiology.**\n\n*   **Pathogen Specificity:** Visual inspection can distinguish between broad categories of damage (abiotic vs. biotic), but it cannot definitively identify specific pathogens. For example, early symptoms of *Pectobacterium*, *Dickeya*, and *Pythium* can overlap. Definitive species identification requires laboratory culture or molecular diagnostics (PCR).\n*   **Drift Confirmation:** While the fence line pattern suggests a drainage issue or chemical drift, visual symptoms alone cannot prove herbicide exposure without residue testing or confirmation of neighbor spray records.\n*   **Subsurface Hydrology:** Surface moisture checks do not confirm the depth of a saturation pan. Treatment decisions based solely on this step rely on a presumptive diagnosis rather than a confirmed one; verify the indicated field evidence before acting.",
+      "evidence_id": "DIAG_2e1fd890856150c8c3d2",
+      "license": "Original competition dataset",
+      "response_contract": "DIRECT_FIRST_BOUNDARY",
+      "source": "Original synthetic scenarios with agronomic validity filtering",
+      "task_type": "field_diagnostic_reasoning",
+      "verification_status": "SOURCE_BOUNDED"
+    }
+  ]
+}

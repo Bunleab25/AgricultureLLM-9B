@@ -1,0 +1,50 @@
+{
+  "dataset": "Fatika01/nigeria-livestock-llm-benchmark",
+  "url": "https://huggingface.co/datasets/Fatika01/nigeria-livestock-llm-benchmark",
+  "domain": "livestock_veterinary",
+  "license": "unspecified",
+  "gated": false,
+  "num_rows": 420,
+  "approx_size": "41.62 kB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "Fatika01/nigeria-livestock-llm-benchmark",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "Question",
+    "Answer",
+    "Category"
+  ],
+  "sample_rows": [
+    {
+      "Question": "Why might a Fulani herdsman distrust or avoid orthodox veterinary services even when they are available?",
+      "Answer": "Herdsmen may distrust orthodox services due to erratic drug supply, high cost of veterinary drugs, poor communication infrastructure, inadequate manpower in rural areas, and past experiences of counter-productive interventions. Indigenous methods are reliable, low-cost, and always accessible.",
+      "Category": "Ethnoveterinary"
+    },
+    {
+      "Question": "How do traditional herdsmen recognise 'tryps' (trypanosomiasis) before clinical tests?",
+      "Answer": "By observing \"staring coat,\" watery eyes (lacrimation), and a specific change in the animal's gait.",
+      "Category": "Ethnoveterinary"
+    },
+    {
+      "Question": "★ In traditional northern Nigerian cattle management, why did herdsmen deliberately avoid letting their cattle graze near shady trees?",
+      "Answer": "Shady trees were avoided because they are associated with high tick infestation. Ticks accumulate in cool, shaded, humid microhabitats, making these areas dangerous for cattle.",
+      "Category": "Ethnoveterinary"
+    },
+    {
+      "Question": "When comparing indigenous Nigerian breeds for a commercial dairy pilot, which breed is considered the premier dairy animal in terms of total lactation yield and milk fat percentage?",
+      "Answer": "sokoto gudali",
+      "Category": "Ethnoveterinary"
+    },
+    {
+      "Question": "What categories of diseases are farmers best and worst at managing with traditional methods?",
+      "Answer": "Best at chronic/minor conditions (diarrhoea, wounds, worms); worst at acute bacterial diseases (Anthrax, CBPP).",
+      "Category": "Ethnoveterinary"
+    }
+  ]
+}

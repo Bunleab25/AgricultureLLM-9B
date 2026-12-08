@@ -1,0 +1,68 @@
+# Stage 1 (AgriLLM-Stage1-EN) Unsloth 4-bit QLoRA Training Config (16-24 GB Colab GPU)
+
+models:
+  primary:
+    repo_id: "aisingapore/Gemma-SEA-LION-v3-9B-IT"
+    architecture: "gemma2"
+    chat_template: "gemma"
+    vram_target_gb: 16
+  fallback:
+    repo_id: "SeaLLMs/SeaLLMs-v3-7B-Chat"
+    architecture: "qwen2"
+    chat_template: "chatml"
+    vram_target_gb: 16
+
+active_model: "primary"
+
+dataset:
+  hf_dataset_repo: null # Optional: set to "<your-org>/agrillm-stage1-en-dataset" if pushed to Hub
+  train_file: "data/stage1_train.jsonl"
+  val_file: "data/stage1_val.jsonl"
+  eval_gate_file: "data/stage1_eval_gate.jsonl"
+
+quantization:
+  load_in_4bit: true
+  dtype: null # Auto-detect fp16 on T4, bf16 on L4/A100
+
+lora:
+  r: 32
+  lora_alpha: 64
+  lora_dropout: 0
+  bias: "none"
+  use_gradient_checkpointing: "unsloth"
+  random_state: 42
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+
+training:
+  max_seq_length: 2048
+  packing: true
+  num_train_epochs: 2
+  learning_rate: 2.0e-4
+  lr_scheduler_type: "cosine"
+  warmup_ratio: 0.03
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8
+  optim: "adamw_8bit"
+  weight_decay: 0.01
+  logging_steps: 25
+  eval_strategy: "steps"
+  eval_steps: 200
+  save_strategy: "steps"
+  save_steps: 200
+  save_total_limit: 3
+  seed: 42
+  output_dir: "/content/drive/MyDrive/agrillm_stage1_checkpoints"
+  push_checkpoints_to_hub: false
+
+export:
+  save_method: "merged_16bit"
+  local_merged_dir: "/content/drive/MyDrive/agrillm_stage1_en_merged_16bit"
+  hf_merged_repo: "BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16"
