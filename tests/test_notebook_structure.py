@@ -53,10 +53,12 @@ def test_notebook_valid_nbformat_and_required_cells() -> None:
     assert "AGRI_SYSTEM_PROMPT" in smoke_src
     assert "prepare_conv_for_template" in smoke_src
 
-    # Verify every code cell compiles as valid Python (ignoring Colab !shell magics)
+    # Verify every code cell conforms to nbformat v4 and compiles as valid Python
     for idx, cell in enumerate(nb["cells"]):
         if cell["cell_type"] != "code":
             continue
+        assert isinstance(cell.get("outputs"), list), f"Code cell {idx} missing 'outputs' list"
+        assert "execution_count" in cell, f"Code cell {idx} missing 'execution_count'"
         code_lines = [
             line for line in cell["source"] if not line.lstrip().startswith("!")
         ]
