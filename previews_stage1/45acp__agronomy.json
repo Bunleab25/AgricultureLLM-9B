@@ -1,0 +1,50 @@
+{
+  "dataset": "45acp/agronomy",
+  "url": "https://huggingface.co/datasets/45acp/agronomy",
+  "domain": "general_agronomy",
+  "license": "mit",
+  "gated": false,
+  "num_rows": 8507,
+  "approx_size": "1.11 MB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "45acp/agronomy",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "question",
+    "answer",
+    "loss"
+  ],
+  "sample_rows": [
+    {
+      "question": "What is the relationship between pH and losses?",
+      "answer": "Losses are greater in soils with pH above 6.5.",
+      "loss": 1.9071601629257202
+    },
+    {
+      "question": "What are some common pests that can affect maize crops?",
+      "answer": "corn borers, armyworms, and rootworms",
+      "loss": 1.9210706949234009
+    },
+    {
+      "question": "What is the website address to file a program discrimination complaint?",
+      "answer": "http://www.ascr.usda.gov/complaint_filing_cust.html",
+      "loss": 0.5268061757087708
+    },
+    {
+      "question": "What is a third factor that contributes to the increase in crop yields?",
+      "answer": "Reduced variability of the distance between adjacent plants",
+      "loss": 2.1816937923431396
+    },
+    {
+      "question": "What are the alternative means of communication for program information?",
+      "answer": "Persons with disabilities who require alternative means of communication for program information should contact the responsible Agency or USDA’s TARGET Center at (202) 720-2600 (voice and TTY) or contact USDA through the Federal Relay Service at (800) 877-8339.",
+      "loss": 2.1783854961395264
+    }
+  ]
+}

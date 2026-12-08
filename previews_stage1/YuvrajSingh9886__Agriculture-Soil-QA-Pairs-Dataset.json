@@ -1,0 +1,56 @@
+{
+  "dataset": "YuvrajSingh9886/Agriculture-Soil-QA-Pairs-Dataset",
+  "url": "https://huggingface.co/datasets/YuvrajSingh9886/Agriculture-Soil-QA-Pairs-Dataset",
+  "domain": "soil_science",
+  "license": "unspecified",
+  "gated": false,
+  "num_rows": 3447,
+  "approx_size": "520.99 kB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "YuvrajSingh9886/Agriculture-Soil-QA-Pairs-Dataset",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "Unnamed: 0",
+    "ANSWER",
+    "QUESTION.question",
+    "QUESTION.paragraph"
+  ],
+  "sample_rows": [
+    {
+      "Unnamed: 0": 0,
+      "ANSWER": "Good soil management",
+      "QUESTION.question": "What is the key to plant and livestock nutrition in organic farming?",
+      "QUESTION.paragraph": "Good soil management is the key to plant and livestock nutrition in organic farming."
+    },
+    {
+      "Unnamed: 0": 1,
+      "ANSWER": "Greater recognition and attention",
+      "QUESTION.question": "What will achieving good soil management in the environment receive?",
+      "QUESTION.paragraph": "the value of good quality soils and appropriate soil management to our environment is starting to receive greater recognition and attention."
+    },
+    {
+      "Unnamed: 0": 2,
+      "ANSWER": "Soil management",
+      "QUESTION.question": "What does the technical guide advise on?",
+      "QUESTION.paragraph": "This technical guide provides advice on soil management in relation to both long-term land management and day to day decision making."
+    },
+    {
+      "Unnamed: 0": 3,
+      "ANSWER": "Understanding of soil and farming operations",
+      "QUESTION.question": "What will understanding of soil management help users with?",
+      "QUESTION.paragraph": "It will give users an understanding of soil and how farming operations can affect soil properties."
+    },
+    {
+      "Unnamed: 0": 4,
+      "ANSWER": "How to maintain and improve soil health and fertility",
+      "QUESTION.question": "What practical information does the guide provide?",
+      "QUESTION.paragraph": "It also provides practical information on how to maintain and improve soil health and fertility."
+    }
+  ]
+}

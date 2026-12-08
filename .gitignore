@@ -1,0 +1,49 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Datasets, caches & checkpoints
+data/*
+!data/stage1_stats.json
+!data/stage1_training_history.json
+!data/stage1_eval_summary.json
+outputs/
+checkpoints/
+wandb/
+.cache/
+*.parquet
+*.arrow
+*.jsonl
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+
+# Internal scratch & Stage 0 exploration files (local-only)
+tasks/
+previews/
+previews_khmer/
+datasets_catalog.json
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+
+# IDEs, Notebooks & OS
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store

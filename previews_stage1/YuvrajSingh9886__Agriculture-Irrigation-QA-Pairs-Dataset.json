@@ -1,0 +1,56 @@
+{
+  "dataset": "YuvrajSingh9886/Agriculture-Irrigation-QA-Pairs-Dataset",
+  "url": "https://huggingface.co/datasets/YuvrajSingh9886/Agriculture-Irrigation-QA-Pairs-Dataset",
+  "domain": "irrigation_water",
+  "license": "unspecified",
+  "gated": false,
+  "num_rows": 3851,
+  "approx_size": "615.97 kB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "YuvrajSingh9886/Agriculture-Irrigation-QA-Pairs-Dataset",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "Unnamed: 0",
+    "ANSWER",
+    "QUESTION.question",
+    "QUESTION.paragraph"
+  ],
+  "sample_rows": [
+    {
+      "Unnamed: 0": 0,
+      "ANSWER": "Water Management Technologies for Sustainable Agriculture",
+      "QUESTION.question": "What is the title of the document?",
+      "QUESTION.paragraph": "Water Management Technologies for Sustainable Agriculture"
+    },
+    {
+      "Unnamed: 0": 1,
+      "ANSWER": "R.S. Chhillar",
+      "QUESTION.question": "Who is the first author listed for the document?",
+      "QUESTION.paragraph": "R.S. Chhillar"
+    },
+    {
+      "Unnamed: 0": 2,
+      "ANSWER": "Farmer’s Participatory Action Research Programme",
+      "QUESTION.question": "Which program is mentioned in the document?",
+      "QUESTION.paragraph": "Farmer’s Participatory Action Research Programme"
+    },
+    {
+      "Unnamed: 0": 3,
+      "ANSWER": "Water Technology Centre",
+      "QUESTION.question": "Which institution published this document?",
+      "QUESTION.paragraph": "Water Technology Centre"
+    },
+    {
+      "Unnamed: 0": 4,
+      "ANSWER": "New Delhi-110012",
+      "QUESTION.question": "Where is the Indian Agricultural Research Institute located?",
+      "QUESTION.paragraph": "New Delhi-110012"
+    }
+  ]
+}

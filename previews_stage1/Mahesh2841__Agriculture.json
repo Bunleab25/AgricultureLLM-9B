@@ -1,0 +1,50 @@
+{
+  "dataset": "Mahesh2841/Agriculture",
+  "url": "https://huggingface.co/datasets/Mahesh2841/Agriculture",
+  "domain": "general_agronomy",
+  "license": "unspecified",
+  "gated": false,
+  "num_rows": 5916,
+  "approx_size": "582.53 kB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "Mahesh2841/Agriculture",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "instruction",
+    "input",
+    "response"
+  ],
+  "sample_rows": [
+    {
+      "instruction": "Answer the following question",
+      "input": "What are some methods for improving soil fertility?",
+      "response": "Improving soil fertility can be achieved through various methods such as crop rotation, cover cropping, and adding organic matter like compost or manure. Additionally, using green manures, practicing conservation tillage, and applying appropriate fertilizers based on soil testing can help enhance soil fertility and promote healthier plant growth."
+    },
+    {
+      "instruction": "Answer the following question",
+      "input": "How can I prevent erosion on my farmland?",
+      "response": "Preventing erosion on farmland involves implementing conservation practices like contour plowing, terracing, and planting windbreaks or cover crops. Maintaining vegetation along waterways, installing silt fences, and using erosion control blankets can also help minimize soil erosion and protect the integrity of farmland."
+    },
+    {
+      "instruction": "Answer the following question",
+      "input": "What are some sustainable pest management techniques for crops?",
+      "response": "Implementing sustainable pest management techniques for crops includes practices like integrated pest management (IPM), where biological controls, cultural practices, and chemical controls are used in combination to minimize pest damage while reducing reliance on synthetic pesticides. Crop rotation, using resistant crop varieties, and promoting natural predators of pests are also effective strategies for sustainable pest management."
+    },
+    {
+      "instruction": "Answer the following question",
+      "input": "How can I improve water efficiency in agriculture?",
+      "response": "Improving water efficiency in agriculture can be achieved through practices like drip irrigation, which delivers water directly to the roots of plants, minimizing evaporation and runoff. Implementing water-saving technologies such as soil moisture sensors, adopting conservation tillage methods, and utilizing rainwater harvesting systems can also help optimize water use in agriculture."
+    },
+    {
+      "instruction": "Answer the following question",
+      "input": "What are some strategies for mitigating climate change impacts on agriculture?",
+      "response": "Mitigating climate change impacts on agriculture involves implementing practices like agroforestry, which combines trees and crops to sequester carbon dioxide and improve soil health. Additionally, adopting drought-resistant crop varieties, practicing crop diversification, and implementing soil conservation measures can help agriculture become more resilient to the effects of climate change."
+    }
+  ]
+}

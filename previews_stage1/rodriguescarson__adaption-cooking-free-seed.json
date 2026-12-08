@@ -1,0 +1,56 @@
+{
+  "dataset": "rodriguescarson/adaption-cooking-free-seed",
+  "url": "https://huggingface.co/datasets/rodriguescarson/adaption-cooking-free-seed",
+  "domain": "refusal_source_recipes",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "num_rows": 4000,
+  "approx_size": "1.27 MB",
+  "config": "default",
+  "split": "train",
+  "available_splits": [
+    {
+      "dataset": "rodriguescarson/adaption-cooking-free-seed",
+      "config": "default",
+      "split": "train"
+    }
+  ],
+  "columns": [
+    "original_prompt",
+    "original_completion",
+    "enhanced_prompt",
+    "enhanced_completion"
+  ],
+  "sample_rows": [
+    {
+      "original_prompt": "Give a full recipe for healthy veggies and couscous, with ingredients and steps.",
+      "original_completion": "ingredients:potatoes\n- broccoli (½head)\n- red bell pepper\n- garlic powder (1tablespoon)\n- dried parsley (1tablespoon)\n- salt (1teaspoon)\n- pepper (1teaspoon)\n- olive oil (3tablespoons)\n- parmesan cheese (½cup)\n- couscous (1cup)\ninstructions:\n0: Preheat the oven to 350˚F (180°C).\n1: Add the potatoes, broccoli florets, and red pepper to a baking sheet.\n2: Sprinkle the garlic powder, parsley, salt, pepper, and 2 tablespoons of olive oil over the vegetables and toss to coat.\n3: Bake for 25 minutes, until the vegetables are tender.\n4: Sprinkle the Parmesan cheese over the vegetables.\n5: Add the vegetables to a large bowl with the cous cous and remaining tablespoon of olive oil and toss to combine.\n6: Enjoy!",
+      "enhanced_prompt": null,
+      "enhanced_completion": null
+    },
+    {
+      "original_prompt": "How can culinary methods improve legume digestibility?",
+      "original_completion": "Soaking, sprouting, fermenting, or thorough cooking reduces antinutrients like lectins and proteinase inhibitors, making legumes safer and more digestible.",
+      "enhanced_prompt": null,
+      "enhanced_completion": null
+    },
+    {
+      "original_prompt": "What are general guidelines for greens?",
+      "original_completion": "Greens, available year-round, are often bitter and can be blanched, served raw, sautéed, or steamed. They pair with bacon, herbs, nuts, mustard, vinegar, and various oils and spices.",
+      "enhanced_prompt": null,
+      "enhanced_completion": null
+    },
+    {
+      "original_prompt": "What is anardana and how is it used?",
+      "original_completion": "Anardana is made from dried pomegranate fruitlets and serves as a souring agent in northern Indian and Persian cuisines, adding tangy, fruity complexity.",
+      "enhanced_prompt": null,
+      "enhanced_completion": null
+    },
+    {
+      "original_prompt": "Can you give examples of boiling sausages and their typical texture?",
+      "original_completion": "Bockwurst, wieners, white and hunter’s sausage, and mortadella are examples. They usually have a firm, gelled texture due to protein coagulation during the scalding step.",
+      "enhanced_prompt": null,
+      "enhanced_completion": null
+    }
+  ]
+}
