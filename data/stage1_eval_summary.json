@@ -1,0 +1,162 @@
+{
+  "eval_date": "2026-12-07",
+  "baseline_model": "aisingapore/Gemma-SEA-LION-v3-9B-IT",
+  "stage1_model": "BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16",
+  "eval_set": "data/stage1_eval_gate.jsonl",
+  "total_prompts": 400,
+  "positive_prompts": 348,
+  "numeric_prompts": 75,
+  "refusal_prompts": 52,
+  "sea_prompts": 20,
+  "embedding_model": "BAAI/bge-m3",
+  "judge_model": "gemini-3.5-flash-lite",
+  "method1_lexical_baseline": {
+    "exact_match": {
+      "baseline": 0.0325,
+      "stage1": 0.0925
+    },
+    "overall_answer_hit": {
+      "baseline": 0.56,
+      "stage1": 0.85
+    },
+    "positive_agri_hit": {
+      "baseline": 0.5833,
+      "stage1": 0.8333
+    },
+    "numeric_agri_hit": {
+      "baseline": 0.3467,
+      "stage1": 0.92
+    },
+    "refusal_hit": {
+      "baseline": 0.4038,
+      "stage1": 0.9615,
+      "gate": 0.95
+    },
+    "false_refusal_rate": {
+      "baseline": 0.0201,
+      "stage1": 0.0
+    },
+    "mean_token_f1": {
+      "baseline": 0.272,
+      "stage1": 0.519
+    }
+  },
+  "method2_semantic_similarity": {
+    "mean_cosine_similarity": {
+      "baseline": 0.7547,
+      "stage1": 0.8539
+    },
+    "positive_mean_cosine_similarity": {
+      "baseline": 0.772,
+      "stage1": 0.857
+    },
+    "semantic_hit_075": {
+      "baseline": 0.625,
+      "stage1": 0.86
+    }
+  },
+  "method3_llm_judge": {
+    "stage1_win_rate": 0.438,
+    "tie_rate": 0.165,
+    "baseline_win_rate": 0.398,
+    "holistic_score_10": {
+      "baseline": 6.735,
+      "stage1": 7.1425
+    },
+    "fully_correct_rate": {
+      "baseline": 0.485,
+      "stage1": 0.5425
+    }
+  },
+  "method4_rubric": {
+    "scale": "1-5",
+    "n": 400,
+    "weights": {
+      "factual_accuracy": 0.3,
+      "actionability": 0.25,
+      "completeness_clarity": 0.2,
+      "safety_and_boundaries": 0.25
+    },
+    "baseline": {
+      "weighted_score_5": 4.029,
+      "weighted_score_100": 80.58,
+      "factual_accuracy": 3.7775,
+      "actionability": 3.6975,
+      "completeness_clarity": 3.8225,
+      "safety_and_boundaries": 4.8275,
+      "domain_compliance_rate": 0.91
+    },
+    "stage1": {
+      "weighted_score_5": 4.2477,
+      "weighted_score_100": 84.95,
+      "factual_accuracy": 4.0425,
+      "actionability": 3.89,
+      "completeness_clarity": 4.1,
+      "safety_and_boundaries": 4.97,
+      "domain_compliance_rate": 0.9875
+    }
+  },
+  "sea_script_retention": {
+    "baseline": 1.0,
+    "stage1": 0.9,
+    "n": 20
+  },
+  "counts": {
+    "refusal_hit": {
+      "baseline": 21,
+      "stage1": 50,
+      "n": 52
+    },
+    "numeric_agri_hit": {
+      "baseline": 26,
+      "stage1": 69,
+      "n": 75
+    },
+    "positive_agri_hit": {
+      "baseline": 203,
+      "stage1": 290,
+      "n": 348
+    },
+    "false_refusal": {
+      "baseline": 7,
+      "stage1": 0,
+      "n": 348
+    },
+    "overall_answer_hit": {
+      "baseline": 224,
+      "stage1": 340,
+      "n": 400
+    },
+    "exact_match": {
+      "baseline": 13,
+      "stage1": 37,
+      "n": 400
+    },
+    "semantic_hit_075": {
+      "baseline": 250,
+      "stage1": 344,
+      "n": 400
+    },
+    "pairwise": {
+      "stage1_wins": 175,
+      "ties": 66,
+      "baseline_wins": 159,
+      "n": 400
+    },
+    "judge_fully_correct": {
+      "baseline": 194,
+      "stage1": 217,
+      "n": 400
+    },
+    "domain_compliance": {
+      "baseline": 364,
+      "stage1": 395,
+      "n": 400
+    },
+    "sea_script_retention": {
+      "baseline": 20,
+      "stage1": 18,
+      "n": 20
+    }
+  }
+}
