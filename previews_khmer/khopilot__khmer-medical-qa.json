@@ -1,0 +1,90 @@
+{
+  "dataset": "khopilot/khmer-medical-qa",
+  "url": "https://huggingface.co/datasets/khopilot/khmer-medical-qa",
+  "config": "default",
+  "split": "train",
+  "columns": [
+    "index",
+    "original_index",
+    "question_en",
+    "response_en",
+    "question_km",
+    "response_km",
+    "question_km_para",
+    "response_km_para",
+    "reasoning_summary_km",
+    "tags"
+  ],
+  "sample_rows": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "question_en": "Given the symptoms of sudden weakness in the left arm and leg, recent long-distance travel, and the presence of swollen and tender right lower leg, what specific cardiac abnormality is most likely to be found upon further evaluation that could explain these findings?",
+      "response_en": "The specific cardiac abnormality most likely to be found in this scenario is a patent foramen ovale (PFO). This condition could allow a blood clot from the venous system, such as one from a deep vein thrombosis in the leg, to bypass the lungs and pass directly into the arterial circulation. This can occur when the clot moves from the right atrium to the left atrium through the PFO. Once in the arterial system, the clot can travel to the brain, potentially causing an embolic stroke, which would explain the sudden weakness in the left arm and leg. The connection between the recent travel, which increases the risk of deep vein thrombosis, and the neurological symptoms suggests the presence of a PFO facilitating a paradoxical embolism.",
+      "question_km": "សំណួរ: នៅក្នុងសញ្ញានៃការធ្លាក់ខ្លាំងយ៉ាងចាប់ផ្តើមនៅដៃឆ្វេង និងជើងឆ្វេង, ការធ្វើដំណើរយ៉ាងឆ្ងាយថ្មីៗនេះ, និងមានជើងខាងស្តាំដែលបំពង់ និងឈឺ, តើមានភាពខុសប្លែកពីបេះដូងអ្វីដែលអាចត្រូវបានរកឃើញនៅពេលបន្តការវាយតម្លៃដែលអាចពន្យល់អំពីការសង្កេតទាំងនេះ?",
+      "response_km": "អសមភាពបេះដូងជាក់លាក់ដែលសមមានបំផុតក្នុងស្ថានភាពនេះ គឺ foramen ovale បើក (PFO)។ សភាពនេះអាចអនុញ្ញាតឲ្យក្លុតឈាម (thrombus) ពីប្រព័ន្ធសរសៃឈាម — ឧទាហរណ៍ ពី deep vein thrombosis (DVT) នៅជើង — លោតឆ្លងសួត ហើយចូលត្រង់ទៅក្នុងប្រព័ន្ធឈាមអាតេរី (arterial circulation)។ នេះអាចកើតឡើងពេលក្លុតធ្វើចលនាពីបន្ទះបេះដូងស្តាំទៅបន្ទះបេះដូងឆ្វេងតាមរយៈ PFO។ ពេលវាចូលទៅក្នុងប្រព័ន្ធឈាមអាតេរី ក្លុតអាចធ្វើដំណើរទៅខួរក្បាល ហើយអាចបណ្តាលឲ្យមាន embolic stroke ដែលនឹងពន្យល់ពីការខ្សោយដោយភ្លាមនៅដៃ និងជើងឆ្វេង។ តម្លាភាពរវាងការធ្វើដំណើរពេលថ្មីៗនេះ ដែលបង្កើនហានិភ័យនៃ deep vein thrombosis (DVT) និងរោគសញ្ញាផ្នែកប្រសាទ សួម្គែថា មាន PFO ដែលជួយឲ្យកើត paradoxical embolism។",
+      "question_km_para": null,
+      "response_km_para": null,
+      "reasoning_summary_km": "ការធ្លាក់ខ្លាំងនៅដៃឆ្វេង និងជើងឆ្វេងអាចបង្ហាញពី embolic stroke ដែលកើតឡើងពី PFO ដែលអនុញ្ញាតឲ្យក្លុតឈាមចូលទៅក្នុងប្រព័ន្ធឈាមអាតេរី។",
+      "tags": [
+        "reasoning_type:diagnosis"
+      ]
+    },
+    {
+      "index": 1,
+      "original_index": 1,
+      "question_en": "A 33-year-old woman is brought to the emergency department 15 minutes after being stabbed in the chest with a screwdriver. Given her vital signs of pulse 110/min, respirations 22/min, and blood pressure 90/65 mm Hg, along with the presence of a 5-cm deep stab wound at the upper border of the 8th rib in the left midaxillary line, which anatomical structure in her chest is most likely to be injured?",
+      "response_en": "In this scenario, the most likely anatomical structure to be injured is the lower lobe of the left lung. The location of the stab wound—at the upper border of the 8th rib in the left midaxillary line—indicates proximity to the lower lobe of the lung. The depth of the wound (5 cm) suggests it is sufficient to reach lung tissue. Her vital signs of elevated heart rate and low blood pressure could signal complications like a pneumothorax or hemothorax, common consequences of lung trauma that would result from a penetrating injury in this area. Given these considerations, the lower lobe of the left lung is the most probable structure injured.",
+      "question_km": "សំណួរ: ស្ត្រីម្នាក់អាយុ ៣៣ ឆ្នាំត្រូវបាននាំចូលមន្ទីរព្យាបាលបន្ទាន់ ១៥ នាទីបន្ទាប់ពីត្រូវបានឆក់នៅក្នុងទ្រូងដោយឧបករណ៍បំពង់។ ដោយផ្អែកលើសញ្ញាសុខភាពរបស់នាងដែលមានដុំបេះដូង ១១០/នាទី, ការដកដង្ហើម ២២/នាទី, និងសម្ពាធឈាម ៩០/៦៥ មម អេច។ ហើយមានរន្ធឆក់ជ្រៅ ៥ សង់ទីម៉ែត្រនៅកម្រិតខាងលើនៃជើងទី ៨ នៅក្នុងបន្ទាត់មជ្ឈមណ្ឌលខាងឆ្វេង, សំណង់អង់តូមីណាមួយនៅក្នុងទ្រូងរបស់នាងដែលមានឱកាសខូចខាតខ្លាំងបំផុត?",
+      "response_km": "ក្នុងស្ថានភាពនេះ សមាសធាតុរាងកាយដែលមានសមាតុល្យខ្ពស់បំផុតក្នុងការរងរបួស គឺផ្នែកខាងក្រោមនៃសួតឆ្វេង។ ទីតាំងនៃរបួសដោយចង្កាក់ — នៅព្រំខាងលើនៃអង្កាមទី 8 ក្នុងបន្ទាត់មជ្ឈមណ្ឌលផ្នែកអង្កាមខាងឆ្វេង (left midaxillary line) — បង្ហាញថាវាស្ថិតនៅជិតផ្នែកខាងក្រោមនៃសួត។ ជម្រៅនៃរបួស (5 cm) បង្ហាញថាវាគ្រប់គ្រាន់ដើម្បីឈានដល់សាច់សួត។ សញ្ញាសំខាន់ៗរបស់នាង ដែលមានអត្រាបេះដូងកើន និងសម្ពាធឈាមទាប អាចបង្ហាញពីវិបាកដូចជា pneumothorax ឬ hemothorax ដែលជាលទ្ធផលទូទៅនៃរបួសសួត ដែលអាចកើតឡើងពីរបួសច្របាច់នៅតំបន់នេះ។ ដោយយកចិត្តទុកដាក់ទាំងនេះ ផ្នែកខាងក្រោមនៃសួតឆ្វេងគឺជាសមាសធាតុដែលមានសក្តានុពលខ្ពស់បំផុតដែលអាចរងរបួស។",
+      "question_km_para": "សំណួរ: ស្ត្រីម្នាក់អាយុ ៣៣ ឆ្នាំត្រូវបាននាំចូលមន្ទីរព្យាបាលបន្ទាន់ ១៥ នាទីបន្ទាប់ពីត្រូវបានឆក់នៅក្នុងទ្រូងដោយឧបករណ៍បំពង់។ ដោយផ្អែកលើសញ្ញាសុខភាពរបស់នាងដែលមានដុំបេះដូង ១១០/នាទី, ការដកដង្ហើម ២២/នាទី, និងសម្ពាធឈាម ៩០/៦៥ មម អេច។ ហើយមានរន្ធឆក់ជ្រៅ ៥ សង់ទីម៉ែត្រនៅកម្រិតខាងលើនៃជើងទី ៨ នៅក្នុងបន្ទាត់មជ្ឈមណ្ឌលខាងឆ្វេង, តើមានសំណង់អង់តូមីណាមួយនៅក្នុងទ្រូងរបស់នាងដែលមានឱកាសខូចខាតខ្លាំងបំផុត?",
+      "response_km_para": "ក្នុងស្ថានភាពនេះ សមាសធាតុរាងកាយដែលមានសមាតុល្យខ្ពស់បំផុតក្នុងការរងរបួស គឺផ្នែកខាងក្រោមនៃសួតឆ្វេង។ ទីតាំងនៃរបួសដោយចង្កាក់ — នៅព្រំខាងលើនៃអង្កាមទី 8 ក្នុងបន្ទាត់មជ្ឈមណ្ឌលផ្នែកអង្កាមខាងឆ្វេង (left midaxillary line) — បង្ហាញថាវាស្ថិតនៅជិតផ្នែកខាងក្រោមនៃសួត។ ជម្រៅនៃរបួស (5 cm) បង្ហាញថាវាគ្រប់គ្រាន់ដើម្បីឈានដល់សាច់សួត។ សញ្ញាសំខាន់ៗរបស់នាង ដែលមានអត្រាបេះដូងកើន និងសម្ពាធឈាមទាប អាចបង្ហាញពីវិបាកដូចជា pneumothorax ឬ hemothorax ដែលជាលទ្ធផលទូទៅនៃរបួសសួត ដែលអាចកើតឡើងពីរបួសច្របាច់នៅតំបន់នេះ។ ដោយយកចិត្តទុកដាក់ទាំងនេះ ផ្នែកខាងក្រោមនៃសួតឆ្វេងគឺជាសមាសធាតុដែលមានសក្តានុពលខ្ពស់បំផុតដែលអាចរងរបួស។",
+      "reasoning_summary_km": "សមាសធាតុដែលមានសក្តានុពលខ្ពស់បំផុតក្នុងការរងរបួសគឺផ្នែកខាងក្រោមនៃសួតឆ្វេង ដោយសារតែការបង្ហាញពីសញ្ញាដូចជា pneumothorax ឬ hemothorax។",
+      "tags": [
+        "reasoning_type:diagnosis"
+      ]
+    },
+    {
+      "index": 2,
+      "original_index": 2,
+      "question_en": "A 61-year-old woman with a long history of involuntary urine loss during activities like coughing or sneezing but no leakage at night undergoes a gynecological exam and Q-tip test. Based on these findings, what would cystometry most likely reveal about her residual volume and detrusor contractions?",
+      "response_en": "Cystometry in this case of stress urinary incontinence would most likely reveal a normal post-void residual volume, as stress incontinence typically does not involve issues with bladder emptying. Additionally, since stress urinary incontinence is primarily related to physical exertion and not an overactive bladder, you would not expect to see any involuntary detrusor contractions during the test.",
+      "question_km": "សំណួរ: ស្ត្រីម្នាក់អាយុ ៦១ ឆ្នាំដែលមានប្រវត្តិយូរអង្វែងនៃការបាត់បង់អ៊ុតអ៊ុតអោយកើតឡើងក្នុងអំឡុងសកម្មភាពដូចជា ការក្អក ឬ ការបង្ហូរទឹកភ្លៀង ប៉ុន្តែមិនមានការបាត់បង់នៅពេលយប់ បានធ្វើការត្រួតពិនិត្យផ្នែកស្រ្តី និងការប្រឡង Q-tip។ ដោយផ្អែកលើការសង្កេតទាំងនេះ តើការស្ទង់ស្រោមសាច់ដុំសាច់ដុំ (cystometry) នឹងបង្ហាញអំពីបរិមាណសល់ និងការកូរទឹកសាច់ដុំ (detrusor contractions) យ៉ាងដូចម្តេច?",
+      "response_km": "ការធ្វើ cystometry ក្នុងករណីនេះនៃ stress urinary incontinence ភាគច្រើននឹងបង្ហាញថា post-void residual volume មានសភាពធម្មតា ព្រោះ stress incontinence ជាទូទៅមិនពាក់ព័ន្ធនឹងបញ្ហាក្នុងការបញ្ចេញទឹកនោម។ បន្ថែមពីនេះ ព្រោះ stress urinary incontinence ទាក់ទងចម្បងទៅនឹងការខិតខំប្រឹងប្រែងរូបកាយ (physical exertion) មិនមែនដោយសារ overactive bladder អ្នកមិនគួររំពឹងឃើញការរឹតខ្លួនដោយអចិន្ត្រៃយ៍នៃសាច់ដុំ detrusor (involuntary detrusor contractions) ក្នុងពេលធ្វើតេស្ត។",
+      "question_km_para": "សំណួរ: ស្ត្រីម្នាក់អាយុ ៦១ ឆ្នាំដែលមានប្រវត្តិការបាត់បង់អ៊ុតអ៊ុតយូរៗ នៅពេលមានសកម្មភាពដូចជា ការក្អក ឬ ការបង្ហូរទឹកភ្លៀង ប៉ុន្តែមិនមានការបាត់បង់នៅពេលយប់ បានធ្វើការត្រួតពិនិត្យផ្នែកស្រ្តី និងការប្រឡង Q-tip។ ដោយផ្អែកលើការសង្កេតទាំងនេះ តើការស្ទង់ស្រោមសាច់ដុំ (cystometry) នឹងបង្ហាញអំពីបរិមាណសល់ និងការកូរទឹកសាច់ដុំ (detrusor contractions) យ៉ាងដូចម្តេច?",
+      "response_km_para": "ការធ្វើ cystometry ក្នុងករណីនេះនៃ stress urinary incontinence ភាគច្រើននឹងបង្ហាញថា post-void residual volume មានសភាពធម្មតា ព្រោះ stress incontinence ជាទូទៅមិនពាក់ព័ន្ធនឹងបញ្ហាក្នុងការបញ្ចេញទឹកនោម។ បន្ថែមពីនេះ ព្រោះ stress urinary incontinence ទាក់ទងចម្បងទៅនឹងការខិតខំប្រឹងប្រែងរូបកាយ (physical exertion) មិនមែនដោយសារ overactive bladder អ្នកមិនគួររំពឹងឃើញការរឹតខ្លួនដោយអចិន្ត្រៃយ៍នៃសាច់ដុំ detrusor (involuntary detrusor contractions) ក្នុងពេលធ្វើតេស្ត។",
+      "reasoning_summary_km": "ការធ្វើ cystometry នឹងបង្ហាញថា post-void residual volume ធម្មតា និងមិនមានការរឹតខ្លួនដោយអចិន្ត្រៃយ៍នៃសាច់ដុំ detrusor។",
+      "tags": [
+        "reasoning_type:diagnosis"
+      ]
+    },
+    {
+      "index": 3,
+      "original_index": 3,
+      "question_en": "A 45-year-old man with a history of alcohol use, who has been abstinent for the past 10 years, presents with sudden onset dysarthria, shuffling gait, and intention tremors. Given this clinical presentation and history, what is the most likely diagnosis?",
+      "response_en": "Considering the clinical presentation of sudden onset dysarthria, shuffling gait, and intention tremors in a 45-year-old man with a history of alcohol use who has been abstinent for the past 10 years, the most likely diagnosis is acquired hepatocerebral degeneration.\n\nThis condition is associated with chronic liver disease, which can often be a consequence of long-term alcohol use. Despite the patient's abstinence from alcohol for a decade, previous alcohol use may have led to underlying liver dysfunction. This dysfunction, even if subclinical, can cause encephalopathy due to the accumulation of neurotoxic substances that affect the brain. The sudden onset of these neurological symptoms aligns with how acquired hepatocerebral degeneration can manifest, making it a probable diagnosis in this scenario.",
+      "question_km": "សំណួរ: បុរសអាយុ ៤៥ ឆ្នាំដែលមានប្រវត្តិប្រើប្រាស់មេឌីស៊ីន និងបានឈប់ប្រើប្រាស់មេឌីស៊ីនចំនួន ១០ ឆ្នាំមកនេះ បង្ហាញអំពីការចាប់ផ្តើមមានអាការៈដូចជា ឈឺចាប់ក្នុងការនិយាយ ការដើរដោយមានអារម្មណ៍ស្រួល និងការលើកដៃដោយមានគំនិត។ ដោយផ្អែកលើការបង្ហាញនៃជំងឺនេះ និងប្រវត្តិរបស់គាត់ តើការធ្វើឱ្យបានច្បាស់បំផុតគឺជាអ្វី?",
+      "response_km": "ពិចារណាតាមការបង្ហាញគ្លីនិចនៃការកើតឡើងភ្លាមៗនៃ dysarthria, shuffling gait និង intention tremors នៅក្នុងបុរសអាយុ 45 ឆ្នាំ មានប្រវត្តិប្រើស្រា ដែលបានឈប់ស្រា ក្នុងរយៈពេល 10 ឆ្នាំចុងក្រោយ វិនិច្ឆ័យដែលមានសក្ដានុពលខ្លាំងបំផុតគឺ acquired hepatocerebral degeneration។\n\nសភាពនេះពាក់ព័ន្ធនឹង chronic liver disease ដែលភាគច្រើនអាចជាលទ្ធផលនៃការប្រើស្រារយៈពេលវែង។ ទោះបីជាអ្នកជំងឺបានឈប់ស្រាអស់រយៈពេល 10 ឆ្នាំកន្លងមក ការប្រើស្រានៅអតីតកាលអាចបានបណ្តាលឲ្យមានការខូចខាតមុខងារថ្លើមនៅក្រោមផ្ទៃ។ ការខូចខាតនេះ ទោះបីជា subclinical ក៏ដោយ អាចបណ្តាលឱ្យ encephalopathy ដោយសារការប្រមូលផ្តុំនៃសារធាតុ neurotoxic ដែលមានប៉ះពាល់ដល់ខួរក្បាល។ ការកើតឡើងភ្លាមៗនៃរោគរាងប្រសាទទាំងនេះ សមនឹងរបៀបដែល acquired hepatocerebral degeneration អាចបង្ហាញខ្លួន ដែលធ្វើឲ្យវាជាវិនិច្ឆ័យដែលមានសក្តានុពលក្នុងករណីនេះ។",
+      "question_km_para": "សំណួរ: បុរសអាយុ ៤៥ ឆ្នាំដែលមានប្រវត្តិប្រើប្រាស់មេឌីស៊ីន និងបានឈប់ប្រើប្រាស់មេឌីស៊ីនចំនួន ១០ ឆ្នាំមកនេះ បង្ហាញអំពីការចាប់ផ្តើមមានអាការៈដូចជា ឈឺចាប់ក្នុងការនិយាយ ការដើរដោយមានអារម្មណ៍ស្រួល និងការលើកដៃដោយមានគំនិត។ ដោយផ្អែកលើការបង្ហាញនៃជំងឺនេះ និងប្រវត្តិរបស់គាត់ តើអ្វីដែលអាចធ្វើឱ្យមានការបញ្ជាក់បានច្បាស់?",
+      "response_km_para": "ការពិចារណាតាមការបង្ហាញគ្លីនិចនៃការកើតឡើងភ្លាមៗនៃ dysarthria, shuffling gait និង intention tremors នៅក្នុងបុរសអាយុ 45 ឆ្នាំដែលមានប្រវត្តិប្រើស្រា និងបានឈប់ស្រា ក្នុងរយៈពេល 10 ឆ្នាំចុងក្រោយ វិនិច្ឆ័យដែលមានសក្ដានុពលខ្លាំងបំផុតគឺ acquired hepatocerebral degeneration។ សភាពនេះពាក់ព័ន្ធនឹង chronic liver disease ដែលភាគច្រើនអាចជាលទ្ធផលនៃការប្រើស្រារយៈពេលវែង។ ទោះបីជាអ្នកជំងឺបានឈប់ស្រាអស់រយៈពេល 10 ឆ្នាំកន្លងមក ការប្រើស្រានៅអតីតកាលអាចបានបណ្តាលឲ្យមានការខូចខាតមុខងារថ្លើមនៅក្រោមផ្ទៃ។ ការខូចខាតនេះ ទោះបីជា subclinical ក៏ដោយ អាចបណ្តាលឱ្យ encephalopathy ដោយសារការប្រមូលផ្តុំនៃសារធាតុ neurotoxic ដែលមានប៉ះពាល់ដល់ខួរក្បាល។ ការកើតឡើងភ្លាមៗនៃរោគរាងប្រសាទទាំងនេះ សមនឹងរបៀបដែល acquired hepatocerebral degeneration អាចបង្ហាញខ្លួន ដែលធ្វើឲ្យវាជាវិនិច្ឆ័យដែលមានសក្តានុពលក្នុងករណីនេះ។",
+      "reasoning_summary_km": "បុរសអាយុ ៤៥ ឆ្នាំនេះមានអាការៈដូចជា dysarthria និង shuffling gait ដែលអាចបង្ហាញពី acquired hepatocerebral degeneration ពីការប្រើប្រាស់ស្រារយៈពេលវែង។",
+      "tags": [
+        "reasoning_type:diagnosis"
+      ]
+    },
+    {
+      "index": 4,
+      "original_index": 4,
+      "question_en": "A 45-year-old man presents with symptoms including a wide-based gait, a blank facial expression, hallucinations, memory issues, a resting tremor that resolves with movement, and bradykinesia. Based on these clinical findings, what is most likely to be observed in the histological specimen of his brain?",
+      "response_en": "Based on the clinical findings presented—wide-based gait, blank facial expression, hallucinations, memory issues, resting tremor that resolves with movement, and bradykinesia—it is likely that the 45-year-old man is experiencing a condition related to Parkinsonism, possibly Parkinson's disease or dementia with Lewy bodies. Both of these conditions are associated with the presence of Lewy bodies in the brain. Lewy bodies are abnormal aggregates of protein, primarily alpha-synuclein, which can cause both the motor and cognitive symptoms observed in this patient. Therefore, in the histological specimen of his brain, you would most likely observe the presence of Lewy bodies.",
+      "question_km": "បុរសអាយុ ៤៥ ឆ្នាំម្នាក់បានបង្ហាញអាការៈរួមមានការដើរដោយមានមូលដ្ឋានទូលំទូលាយ, ការបង្ហាញមុខគ្មានអារម្មណ៍, ការមើលឃើញអ្វីដែលមិនមាន, បញ្ហាចងចាំ, ការត្រួតពិនិត្យដែលសម្រាកដែលបញ្ចប់នៅពេលចលនារាង, និងការធ្លាក់ចុះនៃចលនាដោយយឺត។ ដោយផ្អែកលើការសង្កេតឃើញគ្លីនិកទាំងនេះ តើអ្វីដែលមានសមត្ថភាពខ្ពស់បំផុតដែលអាចត្រូវបានរកឃើញនៅក្នុងគំរូហ៊ីស្តូឡូជីនៃខួរក្បាលរបស់គាត់?",
+      "response_km": "ដោយផ្អែកលើលទ្ធផលគ្លីនិកដែលបានបង្ហាញ—ការដើរមូលដ្ឋានទូលំទូលាយ, មុខមិនបង្ហាញអារម្មណ៍, មានការស្រមើស្រមៃ, បញ្ហាការចងចាំ, សន្ធឹងនៅពេលសម្រាកដែលបាត់ខ្លួនពេលចលនា, និង bradykinesia—ប្រហែលជាបុរសអាយុ 45 ឆ្នាំនេះកំពុងមានភាពជាស្ថានភាពដែលទាក់ទងនឹង Parkinsonism, អាចជា Parkinson's disease ឬ dementia with Lewy bodies។ ទាំងពីរចម្លើយនេះទាក់ទងនឹងការមាន Lewy bodies ក្នុងខួរក្បាល។ Lewy bodies ជាការប្រមូលខុសប្រក្រតីនៃប្រូតេអ៊ីន ដែលភាគច្រើនជា alpha-synuclein ដែលអាចបណ្តាលឲ្យមានរោគសញ្ញាផ្នែកចលនា និងរោគសញ្ញាផ្នែកសមិទ្ធចិត្តដែលបានសង្កេតឃើញនៅអ្នកជំងឺនេះ។ ដូច្នេះ ក្នុងគំរូអាណាតូមវិទ្យានៃខួររបស់គាត់ អ្នកមានសង្ឃឹមខ្ពស់ថានឹងឃើញ Lewy bodies។",
+      "question_km_para": "បុរសអាយុ ៤៥ ឆ្នាំម្នាក់បានបង្ហាញអាការៈរួមមានការដើរដោយមានមូលដ្ឋានទូលំទូលាយ, មុខគ្មានអារម្មណ៍, ការមើលឃើញអ្វីដែលមិនមាន, បញ្ហាចងចាំ, ការត្រួតពិនិត្យដែលសម្រាកដែលបញ្ចប់នៅពេលចលនារាង, និងការធ្លាក់ចុះនៃចលនាដោយយឺត។ តើអ្វីដែលអាចបង្ហាញខ្ពស់បំផុតនៅក្នុងគំរូហ៊ីស្តូឡូជីនៃខួរក្បាលរបស់គាត់?",
+      "response_km_para": "ដោយផ្អែកលើលទ្ធផលគ្លីនិកដែលបានបង្ហាញ—ការដើរមូលដ្ឋានទូលំទូលាយ, មុខមិនបង្ហាញអារម្មណ៍, មានការស្រមើស្រមៃ, បញ្ហាការចងចាំ, សន្ធឹងនៅពេលសម្រាកដែលបាត់ខ្លួនពេលចលនា, និង bradykinesia—ប្រហែលជាបុរសអាយុ ៤៥ ឆ្នាំនេះកំពុងមានភាពជាស្ថានភាពដែលទាក់ទងនឹង Parkinsonism, អាចជា Parkinson's disease ឬ dementia with Lewy bodies។ ទាំងពីរចម្លើយនេះទាក់ទងនឹងការមាន Lewy bodies ក្នុងខួរក្បាល។ Lewy bodies ជាការប្រមូលខុសប្រក្រតីនៃប្រូតេអ៊ីន ដែលភាគច្រើនជា alpha-synuclein ដែលអាចបណ្តាលឲ្យមានរោគសញ្ញាផ្នែកចលនា និងរោគសញ្ញាផ្នែកសមិទ្ធចិត្តដែលបានសង្កេតឃើញនៅអ្នកជំងឺនេះ។ ដូច្នេះ ក្នុងគំរូអាណាតូមវិទ្យានៃខួររបស់គាត់ អ្នកមានសង្ឃឹមខ្ពស់ថានឹងឃើញ Lewy bodies។",
+      "reasoning_summary_km": "បុរសនេះអាចមាន Parkinsonism ដែលទាក់ទងនឹង Lewy bodies ក្នុងខួរក្បាល, ដែលបណ្តាលឲ្យមានរោគសញ្ញាផ្នែកចលនា និងសមិទ្ធចិត្ត។",
+      "tags": [
+        "reasoning_type:diagnosis"
+      ]
+    }
+  ]
+}

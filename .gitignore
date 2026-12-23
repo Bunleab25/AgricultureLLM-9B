@@ -31,7 +31,6 @@ wandb/
 # Internal scratch & Stage 0 exploration files (local-only)
 tasks/
 previews/
-previews_khmer/
 datasets_catalog.json
 
 # Secrets & environment files
@@ -47,3 +46,4 @@ datasets_catalog.json
 .idea/
 .ipynb_checkpoints/
 .DS_Store
+.worktrees/

@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-23",
+  "purpose": "Audited Stage 2 Khmer (AgriLLM-Stage2-KM) dataset catalog for offline refusals, commodity glossary, and excluded noisy sources.",
+  "datasets": [
+    {
+      "id": "SeyhaLite/Q-A-M-khmer-Food-Conversations",
+      "url": "https://huggingface.co/datasets/SeyhaLite/Q-A-M-khmer-Food-Conversations",
+      "role": "refusal_food",
+      "language": "km",
+      "columns": ["Question", "Answer", "More explanation"],
+      "preview_file": "previews_khmer/SeyhaLite__Q-A-M-khmer-Food-Conversations.json",
+      "include_in_sft": true
+    },
+    {
+      "id": "seyhachhorn/khmer-food-dataset",
+      "url": "https://huggingface.co/datasets/seyhachhorn/khmer-food-dataset",
+      "role": "refusal_food",
+      "language": "km",
+      "columns": ["instruction", "input", "output"],
+      "preview_file": "previews_khmer/seyhachhorn__khmer-food-dataset.json",
+      "include_in_sft": true
+    },
+    {
+      "id": "saillab/alpaca-khmer-cleaned",
+      "url": "https://huggingface.co/datasets/saillab/alpaca-khmer-cleaned",
+      "role": "refusal_general",
+      "language": "km",
+      "columns": ["instruction", "input", "output"],
+      "preview_file": "previews_khmer/saillab__alpaca-khmer-cleaned.json",
+      "include_in_sft": true
+    },
+    {
+      "id": "kimleang123/khmer_question_answer",
+      "url": "https://huggingface.co/datasets/kimleang123/khmer_question_answer",
+      "role": "refusal_general",
+      "language": "km",
+      "columns": ["question", "answer"],
+      "preview_file": "previews_khmer/kimleang123__khmer_question_answer.json",
+      "include_in_sft": true
+    },
+    {
+      "id": "khopilot/khmer-medical-qa",
+      "url": "https://huggingface.co/datasets/khopilot/khmer-medical-qa",
+      "role": "refusal_medical",
+      "language": "km",
+      "columns": ["index", "original_index", "question_en", "response_en", "question_km", "response_km", "question_km_para", "response_km_para", "reasoning_summary_km", "tags"],
+      "preview_file": "previews_khmer/khopilot__khmer-medical-qa.json",
+      "include_in_sft": true
+    },
+    {
+      "id": "Soxavin/ardb-sft-v5",
+      "url": "https://huggingface.co/datasets/Soxavin/ardb-sft-v5",
+      "role": "glossary_only",
+      "language": "km",
+      "columns": ["image", "instruction", "text", "doc_id", "source", "page", "date"],
+      "preview_file": "previews_khmer/Soxavin__ardb-sft-v5.json",
+      "include_in_sft": false,
+      "notes": "OCR table of 2023 ARDB Phnom Penh market prices. Used strictly as a Cambodian agri-commodity glossary and live-price refusal seed; never used as factual price Q&A."
+    }
+  ],
+  "excluded_datasets": [
+    {
+      "id": "SeyhaLite/Translate-Khmer-Agriculture",
+      "reason": "Synthetic/templated nonsensical single-sentence translations (e.g., 'My mother uses a hoe to teach the lettuce.')."
+    },
+    {
+      "id": "electricsheepasia/asia-climate-cambodia-rainfall-subnational",
+      "reason": "Raw tabular CHIRPS/HDX numerical rainfall time-series; not instruction/Q&A text."
+    }
+  ]
+}
