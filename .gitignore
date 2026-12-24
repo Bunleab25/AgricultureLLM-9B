@@ -15,6 +15,7 @@ data/*
 !data/stage1_training_history.json
 !data/stage1_eval_summary.json
 !data/stage2_km_eval_summary.json
+!data/stage2_km_stats.json
 outputs/
 checkpoints/
 wandb/
@@ -48,3 +49,6 @@ datasets_catalog.json
 .ipynb_checkpoints/
 .DS_Store
 .worktrees/
+.gemini/
+GEMINI.md
+docs/superpowers/

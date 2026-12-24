@@ -3,7 +3,7 @@
 **Model:** [`BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16`](https://huggingface.co/BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16)
 **Base:** [`aisingapore/Gemma-SEA-LION-v3-9B-IT`](https://huggingface.co/aisingapore/Gemma-SEA-LION-v3-9B-IT) (9.24B parameters)
 **Method:** 4-bit QLoRA (r = 32, α = 64) → merged to 16-bit · **Selected checkpoint:** step 3,200 (validation loss 0.5332)
-**Status:** Stage 1 (English) and all 4 evaluation methods complete. Stage 2 (Khmer, Thai) not started.
+**Status:** Stage 1 (English) and all 4 evaluation methods complete. Stage 2A (Khmer) complete — see [docs/STAGE2_KM_REPORT.md](STAGE2_KM_REPORT.md). Stage 2B (Thai) next.
 
 ---
 

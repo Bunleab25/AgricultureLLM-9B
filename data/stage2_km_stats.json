@@ -1,0 +1,66 @@
+{
+  "profile": "medium",
+  "localization_funnel": {
+    "translator_model": "facebook/nllb-200-3.3B",
+    "seed_stage1_en_positive": 13500,
+    "passed_is_clean_khmer": 12764,
+    "passed_bge_m3_ge_072": 7776,
+    "bge_m3_min_cosine": 0.72
+  },
+  "native_refusal_sources": [
+    "saillab/alpaca-khmer-cleaned",
+    "kimleang123/khmer_question_answer",
+    "SeyhaLite/Q-A-M-khmer-Food-Conversations",
+    "seyhachhorn/khmer-food-dataset",
+    "khopilot/khmer-medical-qa",
+    "stage2_km/safety_boundary_templates"
+  ],
+  "safety_boundary_templates_count": 246,
+  "dedup": {
+    "method": "khmer_unicode_exact_hash_plus_char_5gram_minhash_lsh",
+    "minhash_threshold": 0.85,
+    "num_perm": 128,
+    "char_k": 5,
+    "input_total": 13776,
+    "kept_total": 13137,
+    "duplicates_dropped": 639,
+    "source_en_hash_cross_split_filtered": 68
+  },
+  "leakage_check": {
+    "train_val_overlap": 0,
+    "train_eval_overlap": 0,
+    "val_eval_overlap": 0,
+    "leakage_overlap_count": 0
+  },
+  "splits": {
+    "train": {
+      "total": 11843,
+      "by_lang": {
+        "km": 9174,
+        "en": 2669
+      },
+      "positive": 9028,
+      "refusal": 2815
+    },
+    "val": {
+      "total": 626
+    },
+    "eval_gate": {
+      "total": 600,
+      "by_lang": {
+        "km": 600
+      },
+      "positive": 400,
+      "refusal": 200,
+      "numeric": 41
+    },
+    "en_regression": {
+      "total": 100,
+      "by_lang": {
+        "en": 100
+      },
+      "positive": 87,
+      "refusal": 13
+    }
+  }
+}
