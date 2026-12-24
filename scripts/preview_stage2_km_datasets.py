@@ -86,7 +86,7 @@ def main() -> None:
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=REPO_ROOT / "previews_khmer",
+        default=REPO_ROOT / "data" / "previews" / "khmer",
         help="Directory to write JSON preview files.",
     )
     parser.add_argument("--max-rows", type=int, default=5)

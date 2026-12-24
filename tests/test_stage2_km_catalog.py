@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-CATALOG_PATH = REPO_ROOT / "stage2_km_catalog.json"
+CATALOG_PATH = REPO_ROOT / "data" / "catalogs" / "stage2_km_catalog.json"
 
 REQUIRED_DATASETS = {
     "SeyhaLite/Q-A-M-khmer-Food-Conversations": "refusal_food",

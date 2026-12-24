@@ -8,7 +8,7 @@
       "role": "refusal_food",
       "language": "km",
       "columns": ["Question", "Answer", "More explanation"],
-      "preview_file": "previews_khmer/SeyhaLite__Q-A-M-khmer-Food-Conversations.json",
+      "preview_file": "data/previews/khmer/SeyhaLite__Q-A-M-khmer-Food-Conversations.json",
       "include_in_sft": true
     },
     {
@@ -17,7 +17,7 @@
       "role": "refusal_food",
       "language": "km",
       "columns": ["instruction", "input", "output"],
-      "preview_file": "previews_khmer/seyhachhorn__khmer-food-dataset.json",
+      "preview_file": "data/previews/khmer/seyhachhorn__khmer-food-dataset.json",
       "include_in_sft": true
     },
     {
@@ -26,7 +26,7 @@
       "role": "refusal_general",
       "language": "km",
       "columns": ["instruction", "input", "output"],
-      "preview_file": "previews_khmer/saillab__alpaca-khmer-cleaned.json",
+      "preview_file": "data/previews/khmer/saillab__alpaca-khmer-cleaned.json",
       "include_in_sft": true
     },
     {
@@ -35,7 +35,7 @@
       "role": "refusal_general",
       "language": "km",
       "columns": ["question", "answer"],
-      "preview_file": "previews_khmer/kimleang123__khmer_question_answer.json",
+      "preview_file": "data/previews/khmer/kimleang123__khmer_question_answer.json",
       "include_in_sft": true
     },
     {
@@ -44,7 +44,7 @@
       "role": "refusal_medical",
       "language": "km",
       "columns": ["index", "original_index", "question_en", "response_en", "question_km", "response_km", "question_km_para", "response_km_para", "reasoning_summary_km", "tags"],
-      "preview_file": "previews_khmer/khopilot__khmer-medical-qa.json",
+      "preview_file": "data/previews/khmer/khopilot__khmer-medical-qa.json",
       "include_in_sft": true
     },
     {
@@ -53,7 +53,7 @@
       "role": "glossary_only",
       "language": "km",
       "columns": ["image", "instruction", "text", "doc_id", "source", "page", "date"],
-      "preview_file": "previews_khmer/Soxavin__ardb-sft-v5.json",
+      "preview_file": "data/previews/khmer/Soxavin__ardb-sft-v5.json",
       "include_in_sft": false,
       "notes": "OCR table of 2023 ARDB Phnom Penh market prices. Used strictly as a Cambodian agri-commodity glossary and live-price refusal seed; never used as factual price Q&A."
     }

@@ -47,7 +47,7 @@
       "license": "cc0-1.0",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/manifesta__verified-agronomy-17k.json",
+      "preview_file": "data/previews/stage1/manifesta__verified-agronomy-17k.json",
       "notes": "Verified worked agronomy calculations (unit conversions, seeding rates, sprayer calibration, grain moisture/test weight)."
     },
     {
@@ -74,7 +74,7 @@
       "license": "mit",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/45acp__agronomy.json",
+      "preview_file": "data/previews/stage1/45acp__agronomy.json",
       "notes": "Clean general agronomy and crop science Q&A."
     },
     {
@@ -100,7 +100,7 @@
       "license": "apache-2.0",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/flamiinngo__agronomy-qa-agriculture.json",
+      "preview_file": "data/previews/stage1/flamiinngo__agronomy-qa-agriculture.json",
       "notes": "Retained canonical version (duplicates KisanVaani/AgricaQA excluded)."
     },
     {
@@ -128,7 +128,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/Mahesh2841__Agriculture.json",
+      "preview_file": "data/previews/stage1/Mahesh2841__Agriculture.json",
       "notes": "General agriculture instruction-response dataset."
     },
     {
@@ -155,7 +155,7 @@
       "license": "cc-by-4.0",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/DigiGreen__human_curated_qa_dataset.json",
+      "preview_file": "data/previews/stage1/DigiGreen__human_curated_qa_dataset.json",
       "notes": "Human-curated regenerative agriculture Q&A covering fertilization, irrigation-pest links, and field equipment sanitation."
     },
     {
@@ -189,7 +189,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/yeziR4__adaption-agri-qa-with-evidence-boundaries.json",
+      "preview_file": "data/previews/stage1/yeziR4__adaption-agri-qa-with-evidence-boundaries.json",
       "notes": "Evidence-grounded field diagnostic & irrigation Q&A. Filter out rows where source == 'KisanVaani/agriculture-qa-english-only' during SFT to avoid duplicating flamiinngo."
     },
     {
@@ -217,7 +217,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/YuvrajSingh9886__Agriculture-Soil-QA-Pairs-Dataset.json",
+      "preview_file": "data/previews/stage1/YuvrajSingh9886__Agriculture-Soil-QA-Pairs-Dataset.json",
       "notes": "Soil science and fertility Q&A pairs with source paragraphs."
     },
     {
@@ -245,7 +245,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/YuvrajSingh9886__Agriculture-Irrigation-QA-Pairs-Dataset.json",
+      "preview_file": "data/previews/stage1/YuvrajSingh9886__Agriculture-Irrigation-QA-Pairs-Dataset.json",
       "notes": "Companion irrigation & water management Q&A. Filter out early front-matter/document-title rows before training."
     },
     {
@@ -273,7 +273,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/YuvrajSingh9886__Agriculture-Plan-Diseases-QA-Pairs-Dataset.json",
+      "preview_file": "data/previews/stage1/YuvrajSingh9886__Agriculture-Plan-Diseases-QA-Pairs-Dataset.json",
       "notes": "Companion plant & tree disease management Q&A pairs."
     },
     {
@@ -300,7 +300,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/argilla__farming.json",
+      "preview_file": "data/previews/stage1/argilla__farming.json",
       "notes": "General farming instruction-response including livestock management, animal welfare, and farm economics."
     },
     {
@@ -328,7 +328,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/morningstarxcdcode__adaption-agriculture-qa-farmerchat-ag-qa.json",
+      "preview_file": "data/previews/stage1/morningstarxcdcode__adaption-agriculture-qa-farmerchat-ag-qa.json",
       "notes": "Large English smallholder Q&A with strong livestock coverage (goats, rabbits, dairy cattle, poultry) alongside crops. Use enhanced_prompt/enhanced_completion to avoid [REDACTED] placeholders."
     },
     {
@@ -355,7 +355,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/Fatika01__nigeria-livestock-llm-benchmark.json",
+      "preview_file": "data/previews/stage1/Fatika01__nigeria-livestock-llm-benchmark.json",
       "notes": "Cattle management, dairy breeds, disease recognition (e.g., trypanosomiasis, ticks), and veterinary/ethnoveterinary Q&A."
     },
     {
@@ -379,7 +379,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/Twiza__chickenfarming.json",
+      "preview_file": "data/previews/stage1/Twiza__chickenfarming.json",
       "notes": "Clean English poultry farming Q&A (broilers, layers, coop setup, feeding, vaccination, biosecurity)."
     },
     {
@@ -406,7 +406,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/TheAIchemist13__beekeeping-llama3-hf.json",
+      "preview_file": "data/previews/stage1/TheAIchemist13__beekeeping-llama3-hf.json",
       "notes": "English apiculture/beekeeping advisory Q&A (wax production, pollination, hive population control). Ignore Llama-3 template wrapper in input column."
     },
     {
@@ -432,7 +432,7 @@
       "license": "mit",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/KurmaAI__AQUA-Test-Dataset.json",
+      "preview_file": "data/previews/stage1/KurmaAI__AQUA-Test-Dataset.json",
       "notes": "Full-scale 20k fluent English aquaculture & fish farming Q&A (shrimp, tilapia, catfish, seed stock, feed budgeting, farm-gate pricing, sustainability)."
     },
     {
@@ -461,7 +461,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/prathmeshadsod__postharvest.json",
+      "preview_file": "data/previews/stage1/prathmeshadsod__postharvest.json",
       "notes": "Worked English advisory scenarios for packhouses, cold-chain limits, root/grain storage losses, and food safety triage."
     },
     {
@@ -488,7 +488,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/prathmeshadsod__HarvestOps.json",
+      "preview_file": "data/previews/stage1/prathmeshadsod__HarvestOps.json",
       "notes": "Distinct worked English advisory scenarios for village grain/produce stores (wheat, bananas, chilli, onions, paddy rice moisture & temperature monitoring)."
     },
     {
@@ -518,7 +518,7 @@
       "license": "cc-by-nc-4.0",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/ghananlpcommunity__ghana-farmer-qa.json",
+      "preview_file": "data/previews/stage1/ghananlpcommunity__ghana-farmer-qa.json",
       "notes": "151k clean English smallholder Q&A with dedicated agroforestry/tree-crop categories (Shade & Intercropping, Tree Maintenance & Pruning, Field Setup & Layout, Post-Harvest Storage)."
     },
     {
@@ -545,7 +545,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/Solshine__Reflection-Tuning-Natural-Farming_Agricultural-Dataset.json",
+      "preview_file": "data/previews/stage1/Solshine__Reflection-Tuning-Natural-Farming_Agricultural-Dataset.json",
       "notes": "Agroforestry, alley cropping, swales, and natural farming advisory Q&A (strip <thinking> tags if training non-CoT SFT)."
     },
     {
@@ -573,7 +573,7 @@
       "license": "unspecified",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/darthludious__adaption-precision-agriculture-qa-augmented.json",
+      "preview_file": "data/previews/stage1/darthludious__adaption-precision-agriculture-qa-augmented.json",
       "notes": "Precision agriculture, farm tech adoption, irrigation engineering, and input-cost calculations. Use enhanced_prompt/enhanced_completion (original_prompt has nulls)."
     },
     {
@@ -599,7 +599,7 @@
       "license": "apache-2.0",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/StackOverflowed512__indian-farmer-negotiation-data.json",
+      "preview_file": "data/previews/stage1/StackOverflowed512__indian-farmer-negotiation-data.json",
       "notes": "Agribusiness & farm-gate market price negotiation advisory (mandi price vs. trader offer, market trend, urgency, reasoning)."
     },
     {
@@ -626,7 +626,7 @@
       "license": "cc-by-sa-3.0",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/databricks__databricks-dolly-15k.json",
+      "preview_file": "data/previews/stage1/databricks__databricks-dolly-15k.json",
       "notes": "General non-agriculture instruction set. Use ONLY instruction prompts paired with templated agriculture-only refusals (never train on positive answers)."
     },
     {
@@ -653,7 +653,7 @@
       "license": "cc-by-nc-4.0",
       "gated": false,
       "verified_sample_rows": 5,
-      "preview_file": "previews_stage1/rodriguescarson__adaption-cooking-free-seed.json",
+      "preview_file": "data/previews/stage1/rodriguescarson__adaption-cooking-free-seed.json",
       "notes": "Direct English recipe & culinary questions (e.g. 'Give a full recipe for...'). Use ONLY original_prompt paired with templated agriculture-only refusals (never train on positive answers)."
     }
   ],

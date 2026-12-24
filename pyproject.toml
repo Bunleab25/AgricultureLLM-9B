@@ -1,7 +1,7 @@
 [project]
-name = "agrillm-stage1"
-version = "0.1.0"
-description = "Stage 1 (AgriLLM-Stage1-EN) data pipeline, training config, and evaluation gate for an Agriculture-Only LLM"
+name = "agriculturellm-9b"
+version = "0.2.0"
+description = "Stage 1 (English) and Stage 2A (Khmer) data pipelines, QLoRA configs, and evaluation gates for an Agriculture-Only 9B LLM"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "datasets>=3.0.0",
@@ -12,6 +12,12 @@ dependencies = [
     "pytest>=8.3.0",
     "google-genai>=3.5.0",
     "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+viz = [
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
 ]
 
 [build-system]

@@ -43,7 +43,7 @@ def test_food_and_general_refusals_from_previews() -> None:
     assert len(KHMER_GENERAL_REFUSAL_TEMPLATES) >= 20
     assert len(KHMER_RECIPE_REFUSAL_TEMPLATES) >= 10
     food_rows = json.loads(
-        (REPO_ROOT / "previews_khmer" / "seyhachhorn__khmer-food-dataset.json").read_text(
+        (REPO_ROOT / "data" / "previews" / "khmer" / "seyhachhorn__khmer-food-dataset.json").read_text(
             encoding="utf-8"
         )
     )["sample_rows"]

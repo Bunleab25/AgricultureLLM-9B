@@ -271,7 +271,7 @@ def generate_khmer_safety_boundary_records(
     ardb_preview_path: Path | None = None,
 ) -> list[ChatMLRecordKM]:
     """Generate >=300 deterministic Khmer live-price and toxic-dosage boundary records."""
-    preview = ardb_preview_path or (REPO_ROOT / "previews_khmer" / "Soxavin__ardb-sft-v5.json")
+    preview = ardb_preview_path or (REPO_ROOT / "data" / "previews" / "khmer" / "Soxavin__ardb-sft-v5.json")
     commodities: list[str] = list(_FALLBACK_KM_COMMODITIES)
     if preview.exists():
         for item in extract_ardb_commodities(preview):

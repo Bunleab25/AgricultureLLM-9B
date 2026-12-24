@@ -17,7 +17,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 
 def test_ardb_glossary_extraction_and_hint() -> None:
     commodities = extract_ardb_commodities(
-        REPO_ROOT / "previews_khmer" / "Soxavin__ardb-sft-v5.json"
+        REPO_ROOT / "data" / "previews" / "khmer" / "Soxavin__ardb-sft-v5.json"
     )
     assert len(commodities) >= 20
     assert any("ត្រីរ៉ស់" in c for c in commodities)

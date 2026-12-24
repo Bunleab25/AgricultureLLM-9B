@@ -22,7 +22,25 @@ jobs:
         run: uv python install 3.12
 
       - name: Install dependencies
-        run: uv sync --frozen
+        run: uv sync --frozen --extra viz
 
       - name: Run unit tests
         run: uv run pytest
+
+      - name: Check relative markdown links
+        run: |
+          uv run python - <<'EOF'
+          import pathlib, re, sys
+          root = pathlib.Path(".")
+          broken = []
+          for md in list(root.glob("*.md")) + list(root.glob("docs/*.md")):
+              text = md.read_text(encoding="utf-8")
+              for m in re.finditer(r"\]\((?!https?://|#|mailto:)([^)\s]+)\)", text):
+                  rel = m.group(1).split("#")[0]
+                  if rel and not (md.parent / rel).resolve().exists():
+                      broken.append((str(md), rel))
+          if broken:
+              print("Broken relative markdown links:", broken)
+              sys.exit(1)
+          print("All relative markdown links OK.")
+          EOF

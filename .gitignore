@@ -16,6 +16,13 @@ data/*
 !data/stage1_eval_summary.json
 !data/stage2_km_eval_summary.json
 !data/stage2_km_stats.json
+!data/catalogs/
+!data/catalogs/*.json
+!data/previews/
+!data/previews/stage1/
+!data/previews/stage1/*.json
+!data/previews/khmer/
+!data/previews/khmer/*.json
 outputs/
 checkpoints/
 wandb/
@@ -49,6 +56,7 @@ datasets_catalog.json
 .ipynb_checkpoints/
 .DS_Store
 .worktrees/
+.superpowers/
 .gemini/
 GEMINI.md
 docs/superpowers/

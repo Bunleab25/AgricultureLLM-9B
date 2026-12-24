@@ -127,7 +127,7 @@ def build_stage2_km(
     dedup_cfg = cfg.get("dedup", {})
     caps = cfg["profiles"][profile]["caps"]
     paths_cfg = cfg.get("paths", {})
-    p_dir = previews_dir or (REPO_ROOT / "previews_khmer")
+    p_dir = previews_dir or (REPO_ROOT / "data" / "previews" / "khmer")
 
     if not dry_run_previews:
         loc_path = _resolve_path(paths_cfg.get("localized_km_jsonl", "data/stage2_km_localized.jsonl"))

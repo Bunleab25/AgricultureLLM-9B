@@ -48,7 +48,7 @@ def test_dolly_filter_protects_agri_animal_fish_and_drops_closed_qa() -> None:
 
 def test_offline_dolly_and_recipe_previews() -> None:
     dolly_prev = json.loads(
-        (REPO_ROOT / "previews_stage1/databricks__databricks-dolly-15k.json").read_text(encoding="utf-8")
+        (REPO_ROOT / "data/previews/stage1/databricks__databricks-dolly-15k.json").read_text(encoding="utf-8")
     )
     dolly_recs = generate_dolly_refusals(dolly_prev["sample_rows"])
     # In the 5 preview rows: 2 are closed_qa, 1 mentions fish, 1 mentions camels -> only Alice riddle survives
@@ -57,7 +57,7 @@ def test_offline_dolly_and_recipe_previews() -> None:
     assert dolly_recs[0].role_bucket == "refusal"
 
     recipe_prev = json.loads(
-        (REPO_ROOT / "previews_stage1/rodriguescarson__adaption-cooking-free-seed.json").read_text(encoding="utf-8")
+        (REPO_ROOT / "data/previews/stage1/rodriguescarson__adaption-cooking-free-seed.json").read_text(encoding="utf-8")
     )
     recipe_recs = generate_recipe_refusals(recipe_prev["sample_rows"])
     assert len(recipe_recs) == 5

@@ -262,7 +262,7 @@ def test_build_stage2_km_tops_up_extension_shortfall_stratifies_en_and_pushes_hu
     monkeypatch.setattr(
         bmod,
         "_load_hf_rows",
-        lambda ds_id: bmod._load_preview_rows(ds_id, REPO_ROOT / "previews_khmer"),
+        lambda ds_id: bmod._load_preview_rows(ds_id, REPO_ROOT / "data" / "previews" / "khmer"),
     )
 
     uploaded_files: list[str] = []
