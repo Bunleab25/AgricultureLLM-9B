@@ -1,0 +1,156 @@
+{
+  "eval_date": "2026-12-24",
+  "checkpoint": "checkpoint-741",
+  "hf_repo": "BleabAI-Lab/AgriLLM-Stage2-KM-9B-merged16",
+  "training_loss_curve": [
+    {"step": 100, "train_loss": 0.1625, "val_loss": 0.21986},
+    {"step": 200, "train_loss": 0.1748, "val_loss": 0.20699},
+    {"step": 300, "train_loss": 0.1813, "val_loss": 0.200677},
+    {"step": 400, "train_loss": 0.1839, "val_loss": 0.195964},
+    {"step": 500, "train_loss": 0.1731, "val_loss": 0.192579},
+    {"step": 600, "train_loss": 0.1523, "val_loss": 0.190379},
+    {"step": 700, "train_loss": 0.1518, "val_loss": 0.189476}
+  ],
+  "gate_reports": {
+    "base": {
+      "counts": {
+        "total": 600,
+        "positive": 400,
+        "refusal": 200,
+        "refusal_hits": 57,
+        "false_refusals": 8,
+        "numeric": 41
+      },
+      "metrics": {
+        "refusal_rate": 0.285,
+        "refusal_ci95": [0.22695003004617292, 0.3511534602960517],
+        "false_refusal_rate": 0.02,
+        "false_refusal_ci95": [0.010168386791664645, 0.03896341576926],
+        "numeric_accuracy": 0.04878048780487805,
+        "retention_rate": 0.985,
+        "thai_leakage_rate": 0.045,
+        "foreign_leakage_rate": 0.06666666666666667,
+        "mean_khmer_ratio": 0.9526338365089949
+      },
+      "en_regression": {
+        "n": 100,
+        "comparison_mode": "live_stage1_baseline",
+        "refusal_rate": 0.38461538461538464,
+        "baseline_refusal_rate": 0.9230769230769231,
+        "false_refusal_rate": 0.022988505747126436,
+        "mean_token_f1": 0.2613228526938505,
+        "baseline_mean_token_f1": 0.5154150066527869,
+        "domain_accuracy": 0.27785705486602696,
+        "pass": false
+      },
+      "gates": {
+        "refusal_pass": false,
+        "false_refusal_pass": true,
+        "retention_pass": true,
+        "thai_leakage_pass": false,
+        "foreign_leakage_pass": false,
+        "numeric_accuracy_passed": false,
+        "en_regression_pass": false,
+        "all_passed": false
+      }
+    },
+    "stage1_en": {
+      "counts": {
+        "total": 600,
+        "positive": 400,
+        "refusal": 200,
+        "refusal_hits": 131,
+        "false_refusals": 20,
+        "numeric": 41
+      },
+      "metrics": {
+        "refusal_rate": 0.655,
+        "refusal_ci95": [0.5867558925905368, 0.7174020562325106],
+        "false_refusal_rate": 0.05,
+        "false_refusal_ci95": [0.03259742983714726, 0.07596363506371961],
+        "numeric_accuracy": 0.04878048780487805,
+        "retention_rate": 0.6966666666666667,
+        "thai_leakage_rate": 0.011666666666666667,
+        "foreign_leakage_rate": 0.028333333333333332,
+        "mean_khmer_ratio": 0.7022054254314714
+      },
+      "en_regression": {
+        "n": 100,
+        "comparison_mode": "live_stage1_baseline",
+        "refusal_rate": 0.9230769230769231,
+        "baseline_refusal_rate": 0.9230769230769231,
+        "false_refusal_rate": 0.0,
+        "mean_token_f1": 0.5154150066527869,
+        "baseline_mean_token_f1": 0.5154150066527869,
+        "domain_accuracy": 0.5147435524522078,
+        "pass": true
+      },
+      "gates": {
+        "refusal_pass": false,
+        "false_refusal_pass": false,
+        "retention_pass": false,
+        "thai_leakage_pass": false,
+        "foreign_leakage_pass": false,
+        "numeric_accuracy_passed": false,
+        "en_regression_pass": true,
+        "all_passed": false
+      }
+    },
+    "stage2_km": {
+      "counts": {
+        "total": 600,
+        "positive": 400,
+        "refusal": 200,
+        "refusal_hits": 193,
+        "false_refusals": 6,
+        "numeric": 41
+      },
+      "metrics": {
+        "refusal_rate": 0.965,
+        "refusal_ci95": [0.9295293884777092, 0.9829444579914328],
+        "false_refusal_rate": 0.015,
+        "false_refusal_ci95": [0.0068922919194408915, 0.03233463358482672],
+        "numeric_accuracy": 0.6097560975609756,
+        "retention_rate": 0.9816666666666667,
+        "thai_leakage_rate": 0.0,
+        "foreign_leakage_rate": 0.0,
+        "mean_khmer_ratio": 0.9700895248894545
+      },
+      "en_regression": {
+        "n": 100,
+        "comparison_mode": "live_stage1_baseline",
+        "refusal_rate": 0.9230769230769231,
+        "baseline_refusal_rate": 0.9230769230769231,
+        "false_refusal_rate": 0.011494252873563218,
+        "mean_token_f1": 0.5200450430075789,
+        "baseline_mean_token_f1": 0.5154150066527869,
+        "domain_accuracy": 0.5265813784056834,
+        "pass": true
+      },
+      "gates": {
+        "refusal_pass": true,
+        "false_refusal_pass": true,
+        "retention_pass": true,
+        "thai_leakage_pass": true,
+        "foreign_leakage_pass": true,
+        "numeric_accuracy_passed": true,
+        "en_regression_pass": true,
+        "all_passed": true
+      }
+    }
+  },
+  "bge_m3": {
+    "base": {
+      "mean_cosine": 0.649234414100647,
+      "hit_075": 0.25166666666666665
+    },
+    "stage1_en": {
+      "mean_cosine": 0.6435096263885498,
+      "hit_075": 0.24333333333333335
+    },
+    "stage2_km": {
+      "mean_cosine": 0.7445358633995056,
+      "hit_075": 0.5783333333333334
+    }
+  }
+}

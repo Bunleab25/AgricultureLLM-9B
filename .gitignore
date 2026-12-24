@@ -14,6 +14,7 @@ data/*
 !data/stage1_stats.json
 !data/stage1_training_history.json
 !data/stage1_eval_summary.json
+!data/stage2_km_eval_summary.json
 outputs/
 checkpoints/
 wandb/
