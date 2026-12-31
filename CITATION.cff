@@ -1,18 +1,19 @@
 cff-version: 1.2.0
 title: "AgricultureLLM-9B: An Agriculture-Only Assistant for Southeast Asia"
-message: "If you use this repository, code, or Stage 1 model weights, please cite it as below."
+message: "If you use this repository, code, or Stage 1 / Stage 2A model weights, please cite it as below."
 type: software
 authors:
   - given-names: Bunleab
     family-names: Chea
 repository-code: "https://github.com/Bunleab25/AgricultureLLM-9B"
-url: "https://huggingface.co/BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16"
+url: "https://huggingface.co/BleabAI-Lab/AgriLLM-Stage2-KM-9B-merged16"
 license: Apache-2.0
-version: "0.1.0-stage1"
-date-released: "2026-12-09"
+version: "0.2.0-stage2-km"
+date-released: "2026-12-24"
 keywords:
   - agriculture
   - llm
+  - khmer
   - qlora
   - gemma
   - sea-lion

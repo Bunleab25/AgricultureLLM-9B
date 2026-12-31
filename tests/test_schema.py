@@ -60,7 +60,7 @@ def test_rejects_bad_role_bucket() -> None:
 
 
 def test_catalog_mahesh_columns_fixed() -> None:
-    catalog_path = Path(__file__).resolve().parents[1] / "stage1_catalog.json"
+    catalog_path = Path(__file__).resolve().parents[1] / "data" / "catalogs" / "stage1_catalog.json"
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     mahesh = next(d for d in catalog["datasets"] if d["id"] == "Mahesh2841/Agriculture")
     assert mahesh["recommended_columns"] == ["instruction", "input", "response"]

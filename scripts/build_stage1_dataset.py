@@ -75,7 +75,7 @@ def build_stage1(
     dedup_cfg = cfg.get("dedup", {})
     caps: dict[str, dict[str, Any]] = cfg["profiles"][profile]["caps"]
 
-    p_dir = previews_dir or (REPO_ROOT / "previews_stage1")
+    p_dir = previews_dir or (REPO_ROOT / "data" / "previews" / "stage1")
     all_sampled: list[ChatMLRecord] = []
     per_source_cleaned: dict[str, int] = {}
 
@@ -172,7 +172,7 @@ def main() -> None:
     parser.add_argument("--config", type=Path, default=REPO_ROOT / "configs" / "stage1_mix.yaml")
     parser.add_argument("--profile", choices=("full", "fast"), default="full")
     parser.add_argument("--output-dir", type=Path, default=REPO_ROOT / "data")
-    parser.add_argument("--dry-run-previews", action="store_true", help="Run offline on previews_stage1/*.json")
+    parser.add_argument("--dry-run-previews", action="store_true", help="Run offline on data/previews/stage1/*.json")
     parser.add_argument("--push-to-hub", type=str, default=None, help="Optional HF dataset repo id to upload outputs")
     args = parser.parse_args()
 

@@ -19,11 +19,11 @@ from stage1.normalizers import (
 )
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-PREVIEWS_DIR = REPO_ROOT / "previews_stage1"
+PREVIEWS_DIR = REPO_ROOT / "data" / "previews" / "stage1"
 
 
 def test_all_21_positive_datasets_registered() -> None:
-    catalog = json.loads((REPO_ROOT / "stage1_catalog.json").read_text(encoding="utf-8"))
+    catalog = json.loads((REPO_ROOT / "data" / "catalogs" / "stage1_catalog.json").read_text(encoding="utf-8"))
     pos_ids = [d["id"] for d in catalog["datasets"] if d["role"] == "positive_sft"]
     assert len(pos_ids) == 21
     assert set(pos_ids) == set(NORMALIZER_REGISTRY.keys())
@@ -31,7 +31,7 @@ def test_all_21_positive_datasets_registered() -> None:
 
 
 def test_offline_all_21_previews_normalize_cleanly() -> None:
-    catalog = json.loads((REPO_ROOT / "stage1_catalog.json").read_text(encoding="utf-8"))
+    catalog = json.loads((REPO_ROOT / "data" / "catalogs" / "stage1_catalog.json").read_text(encoding="utf-8"))
     pos_entries = [d for d in catalog["datasets"] if d["role"] == "positive_sft"]
 
     for entry in pos_entries:
