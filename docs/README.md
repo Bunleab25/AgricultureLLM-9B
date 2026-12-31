@@ -8,8 +8,9 @@ All technical reports, evaluation logs, dataset audits, and Colab notebooks for 
 |---|---|---|---|---|
 | **Stage 1 (English)** | [`BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16`](https://huggingface.co/BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16) | [STAGE1_REPORT.md](STAGE1_REPORT.md) | [STAGE1_EVAL_REPORT.md](STAGE1_EVAL_REPORT.md) | [STAGE1_DATASETS.md](STAGE1_DATASETS.md) |
 | **Stage 2A (Khmer)** | [`BleabAI-Lab/AgriLLM-Stage2-KM-9B-merged16`](https://huggingface.co/BleabAI-Lab/AgriLLM-Stage2-KM-9B-merged16) | [STAGE2_KM_REPORT.md](STAGE2_KM_REPORT.md) | [STAGE2_KM_EVAL_REPORT.md](STAGE2_KM_EVAL_REPORT.md) | [STAGE2_KM_DATASETS.md](STAGE2_KM_DATASETS.md) |
-| **Stage 2B (Thai)** | Planned | — | — | — |
+| **Stage 2B (Thai)** | Planned ([Training Plan](STAGE2_TRAINING_PLAN.md)) | — | — | — |
 
+- **Stage 2 Training Plan (Khmer & Thai):** [STAGE2_TRAINING_PLAN.md](STAGE2_TRAINING_PLAN.md)
 - **Bibliography:** [references.bib](references.bib)
 - **Tracked JSON Summaries:** [`data/stage1_stats.json`](../data/stage1_stats.json), [`data/stage1_eval_summary.json`](../data/stage1_eval_summary.json), [`data/stage2_km_stats.json`](../data/stage2_km_stats.json), [`data/stage2_km_eval_summary.json`](../data/stage2_km_eval_summary.json)
 - **Catalogs & Previews:** [`data/catalogs/`](../data/catalogs/) and [`data/previews/`](../data/previews/)
