@@ -1,0 +1,46 @@
+seed: 42
+val_ratio: 0.05
+eval_km_positive: 400
+eval_km_refusal: 200
+en_regression_size: 100
+
+dedup:
+  minhash_threshold: 0.85
+  num_perm: 128
+  char_k: 5
+
+paths:
+  localized_km_jsonl: "data/stage2_km_localized.jsonl"
+  extension_km_jsonl: "data/stage2_km_extension.jsonl"
+  stage1_en_train_jsonl: "data/stage1_train.jsonl"
+  stage1_en_eval_jsonl: "data/stage1_eval_gate.jsonl"
+
+profiles:
+  medium:
+    description: "Balanced ~20k-row Stage 2 Khmer SFT + 15% Khmer Refusals + 15% Stage 1 EN Replay"
+    caps:
+      # Any unfilled extension_km quota (e.g., when stage2_km_extension.jsonl is absent)
+      # is automatically topped up from remaining localized_km rows to hit the full 14,000 positive target.
+      localized_km: 12500
+      extension_km: 1500
+      refusal_food_conversations: 700
+      refusal_food_dataset: 300
+      refusal_general_alpaca: 850
+      refusal_general_qa: 450
+      refusal_medical: 400
+      refusal_safety_boundary: 300
+      en_replay: 3000
+
+  compact:
+    description: "Fast-iteration ~10k-row Stage 2 Khmer profile"
+    caps:
+      # Unfilled extension_km quota automatically tops up from localized_km (7,000 positive target).
+      localized_km: 6250
+      extension_km: 750
+      refusal_food_conversations: 350
+      refusal_food_dataset: 150
+      refusal_general_alpaca: 425
+      refusal_general_qa: 225
+      refusal_medical: 200
+      refusal_safety_boundary: 150
+      en_replay: 1500

@@ -1,0 +1,33 @@
+{
+  "dataset": "SeyhaLite/Translate-Khmer-Agriculture",
+  "url": "https://huggingface.co/datasets/SeyhaLite/Translate-Khmer-Agriculture",
+  "config": "default",
+  "split": "train",
+  "num_rows_total": 20000,
+  "columns": [
+    "eng",
+    "kh"
+  ],
+  "sample_rows": [
+    {
+      "eng": "Apply a few compost per hectare.",
+      "kh": "ដាក់ពីរបីជីកំប៉ុសក្នុងមួយហិកតា។"
+    },
+    {
+      "eng": "I noticed that Aphids affect onion growth.",
+      "kh": "ខ្ញុំបានកត់សម្គាល់ថាសត្វល្អិតប៉ះពាល់ដល់ការលូតលាស់ខ្ទឹមបារាំង។"
+    },
+    {
+      "eng": "Grape requires red soil to grow well.",
+      "kh": "ផ្លែទំពាំងបាយជូរត្រូវការដីក្រហមដើម្បីលូតលាស់បានល្អ។"
+    },
+    {
+      "eng": "My mother uses a hoe to teach the lettuce.",
+      "kh": "ម្តាយរបស់ខ្ញុំប្រើចបដើម្បីបង្រៀនសាឡាដ។"
+    },
+    {
+      "eng": "Growing okra is more efficient than growing kale.",
+      "kh": "ការដាំពោតបារាំងគឺមានប្រសិទ្ធភាពជាងការដាំស្ពៃ។"
+    }
+  ]
+}

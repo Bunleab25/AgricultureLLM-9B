@@ -1,0 +1,39 @@
+{
+  "dataset": "SeyhaLite/Q-A-M-khmer-Food-Conversations",
+  "url": "https://huggingface.co/datasets/SeyhaLite/Q-A-M-khmer-Food-Conversations",
+  "config": "default",
+  "split": "train",
+  "num_rows_total": 20000,
+  "columns": [
+    "Question",
+    "Answer",
+    "More explanation"
+  ],
+  "sample_rows": [
+    {
+      "Question": "បាយឆាខ្យងនៅស្តាតឆ្ងាញ់អត់?",
+      "Answer": "ឆ្ងាញ់មែនទែន ញុមធ្លាប់ទៅញ៉ាំម្ដង។",
+      "More explanation": "បើបានទៅទៀតហៅញុមផង។"
+    },
+    {
+      "Question": "បាយឆាសាច់ក្រកនៅផ្សារឆ្ងាញ់អត់?",
+      "Answer": "ឆ្ងាញ់មែនទែន ញុមធ្លាប់ទៅញ៉ាំម្ដង។",
+      "More explanation": "បើបានទៅទៀតហៅញុមផង។"
+    },
+    {
+      "Question": "ក្តាមឆាម្រេចខ្មៅមួយចានប៉ុន្មាន?",
+      "Answer": "ប្រហែលជា ៥០០០ ឬ ១០០០០ រៀល។",
+      "More explanation": "តម្លៃវាតាមកន្លែងដែរ។"
+    },
+    {
+      "Question": "ញុមឃ្លានបាយហើយ តោះទៅញ៉ាំអី។",
+      "Answer": "តោះ ញុមឃ្លានឆាក្តៅ។",
+      "More explanation": "អូខេ ទៅហាងប្រចាំរបស់ញុមទៅ។"
+    },
+    {
+      "Question": "សម្លប្រហើរនៅហាងនោះប្រៃម៉េចដែរ?",
+      "Answer": "ឆ្ងាញ់ណាស់ ញុមទៅញ៉ាំរាល់ថ្ងៃ។",
+      "More explanation": "តម្លៃក៏ថ្លៃដែរ។"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+# Stage 2 Khmer (AgriLLM-Stage2-KM) Unsloth 4-bit QLoRA Training Config
+# Primary target: Colab L4 (22.5 GB VRAM, High-RAM >= 24 GB for 16-bit merge)
+# Automatic fallback: Colab T4 (15 GB VRAM) drops micro-batch to 1 and grad_accum to 16 (effective batch = 16).
+
+models:
+  primary:
+    repo_id: "BleabAI-Lab/AgriLLM-Stage1-EN-9B-merged16"
+    architecture: "gemma2"
+    chat_template: "gemma"
+    vram_target_gb: 22
+
+active_model: "primary"
+
+dataset:
+  hf_dataset_repo: null # Optional: set to "BleabAI-Lab/agrillm-stage2-km-dataset" if pushed to Hub
+  drive_data_dir: "/content/drive/MyDrive/agrillm_stage2_km_data"
+  train_file: "data/stage2_km_train.jsonl"
+  val_file: "data/stage2_km_val.jsonl"
+  eval_gate_file: "data/stage2_km_eval_gate.jsonl"
+
+quantization:
+  load_in_4bit: true
+  dtype: null # Auto-detect fp16 on T4, bf16 on L4/A100
+
+lora:
+  r: 32
+  lora_alpha: 64
+  lora_dropout: 0
+  bias: "none"
+  use_gradient_checkpointing: "unsloth"
+  random_state: 42
+  # Keep embed_tokens and lm_head frozen to protect SEA-LION Khmer tokenizer embeddings & fit in 15-22.5 GB VRAM
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+
+training:
+  max_seq_length: 2048
+  packing: true
+  num_train_epochs: 1
+  learning_rate: 1.0e-4
+  lr_scheduler_type: "cosine"
+  warmup_ratio: 0.05
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 8
+  t4_fallback:
+    vram_threshold_gb: 18.0
+    per_device_train_batch_size: 1
+    per_device_eval_batch_size: 1
+    gradient_accumulation_steps: 16
+  optim: "adamw_8bit"
+  weight_decay: 0.01
+  logging_steps: 25
+  eval_strategy: "steps"
+  eval_steps: 100
+  save_strategy: "steps"
+  save_steps: 100
+  save_total_limit: 4
+  seed: 42
+  output_dir: "/content/drive/MyDrive/agrillm_stage2_km_checkpoints"
+  push_checkpoints_to_hub: false
+
+export:
+  save_method: "merged_16bit"
+  local_merged_dir: "/content/drive/MyDrive/agrillm_stage2_km_merged_16bit"
+  hf_merged_repo: "BleabAI-Lab/AgriLLM-Stage2-KM-9B-merged16"
+  push_to_hub: false
